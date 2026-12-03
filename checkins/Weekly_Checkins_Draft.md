@@ -11,8 +11,8 @@ subtitle: "Supporting document for Assessment 2: Individual Presentation"
 
 - **Mini-sprint (Week 1):** rapid design challenge, a new snack for people working or studying from home.
 - **Sprint 1 (Weeks 2–4):** synthesis of research data from *PastTimes*, a Bristol project on making history engaging for adults, ending with insights and How Might We (HMW) questions.
-- **Sprint 2 (Weeks 5–7):** idea generation and evaluation with Team B2 **[EDIT: confirm the brief. I have assumed it built on Team 14's "So...what's the problem?" report on women and girls in sport]**.
-- **Sprint 3 (Weeks 8–10):** prototyping and delivery **[EDIT: brief]**.
+- **Sprint 2 (Weeks 5–7):** idea generation (brainwriting, rolestorming, SCAMPER) and idea evaluation (dot voting, idea portfolio, decision matrix) with Team B2 **[EDIT: confirm the brief. I have assumed it built on Team 14's "So...what's the problem?" report on women and girls in sport]**.
+- **Sprint 3 (Weeks 8–10):** *Urban Childhoods*: choosing one of 14 ideas developed from Arup's *Cities Alive* report, mapping family personas' journeys, then building, testing and iterating a physical prototype.
 
 # Check-in 1 (Week 1): Starting point
 
@@ -184,11 +184,13 @@ What has not changed is my belief that innovation must create value for real peo
 
 …**[EDIT the specifics]**
 
-1. **Catch up on the readings** I only skimmed (Liedtka, 2013; Micheli et al., 2019; Dorst, 2004), and add at least one academic source to each check-in, so that my reflections evaluate rather than only describe.
-2. **Build a "tools log":** one page per tool (affinity diagram, concept map, iceberg model, ERAF, HMW template, brainwriting), recording its purpose, how we used it, what worked, its limitations and a source.
-3. **Draft a one-page timeline of my key moments** (mini-sprint, Sprint 1 synthesis, reframing, Sprint 2 ideation) as the backbone of my five-minute presentation.
-4. **Practise speaking:** answer the Week 4 peer-assessment questions, such as "Why is the synthesis stage important?", out loud in under 90 seconds, at least twice this week.
-5. **Prepare for Sprint 2 with Team B2:** re-read the Team 14 report, agree how we will make decisions and share work, and list the insights we will ideate from.
+This week's lecture set out what consolidation week is for, so my plan follows it:
+
+1. **Evaluate Team B2's ideas from Week 5** with the three tools introduced this week (dot voting, the idea portfolio and the decision matrix), and record the process and outcomes on our Miro board.
+2. **Start our group slideshow**, capturing each activity and its outputs from ideation (Week 5) and idea evaluation (Week 6), so it can become the basis of our group video.
+3. **Collate my check-ins into one document** and review them against the four marking criteria, adding at least one academic source to each reflection (for example, Liedtka, 2013; Micheli et al., 2019; Dorst, 2004).
+4. **Do a deep dive on two tools**, affinity diagramming and the HMW template, reading beyond the slides so that I can discuss their strengths and limitations in the Q&A.
+5. **Practise telling the story of my learning journey** to a classmate in five minutes, using a one-page timeline of key moments (mini-sprint, Sprint 1 synthesis, reframing, Sprint 2 ideation).
 
 I will follow the unit's guide of about 15 hours of independent work and review this list on Friday.
 
@@ -200,87 +202,89 @@ I will follow the unit's guide of about 15 hours of independent work and review 
 
 In my previous studies **[EDIT: e.g. undergraduate degree in … in …]**, most group projects worked the same way. One person, usually the most confident member or the one with the best grades, became the leader. We split the assignment into sections, everyone wrote their part separately, and the leader combined them at the end. When we had to choose a direction, we usually voted or simply followed the leader. Open disagreement was rare. Challenging a teammate in front of others could feel impolite, so people often agreed in the meeting and complained privately afterwards.
 
-This approach was efficient: decisions were quick and we always submitted on time. But looking back, it had clear weaknesses. In Katzenbach and Smith's (1993) terms, we were a *working group* rather than a *team*: we shared information, but accountability was individual and there was no real shared purpose. Fast agreement without debate is also a warning sign of groupthink (Janis, 1972), and Lencioni (2002) explains how fear of conflict leads to a lack of real commitment, which explains why some decisions everyone had "agreed" to were never followed through. The deeper issue was a lack of psychological safety (Edmondson, 1999): people did not feel safe to disagree.
+This approach was efficient: decisions were quick and we always submitted on time. But looking back, it had clear weaknesses. In Katzenbach and Smith's (1993) terms, we were a *working group* rather than a *team*: we shared information, but accountability was individual and there was no real shared purpose. Fast agreement without debate is also a warning sign of groupthink (Janis, 1972), and Lencioni (2002) explains how fear of conflict leads to a lack of real commitment, which is why some decisions everyone had "agreed" to were never followed through. The deeper issue was a lack of psychological safety (Edmondson, 1999): people did not feel safe to disagree.
 
-In Team B2, a six-person team with different backgrounds, I am trying different approaches. Before discussing options, we each write down our own view first, which stops the loudest opinion from setting the direction. We agree criteria before choosing, so the discussion is about evidence rather than personalities. I have also learned that agreement and alignment are not the same thing: a decision only holds if people have had a real chance to disagree with it.
+In Team B2, a six-person team with different backgrounds, I am trying different approaches. Before discussing options, we each write down our own view first, which stops the loudest opinion from setting the direction. We agree criteria before choosing, so the discussion is about evidence rather than personalities. The equity-share check-in also helped, because it made each person's contribution visible and gave us a neutral way to talk about uneven participation **[EDIT: if this is how you used it]**. I have also learned that agreement and alignment are not the same thing: a decision only holds if people have had a real chance to disagree with it.
 
 ## Q2. Consider how you evaluate ideas. Do you study one concept at a time (going deep)? Do you look at a large number of ideas first, before choosing a path or two (going broad)? When might it be appropriate or advantageous to go broad, and when is it better to go deep?
 
-My natural tendency is to **go deep too early** **[EDIT: reverse this if it is not true of you]**. Once I like an idea, I start developing and defending it instead of looking for alternatives. Razzouk and Shute (2012) describe this as a typical novice pattern: less experienced designers tend to work depth-first and become fixated on early concepts, while experts tend to work breadth-first. Liedtka (2013) gives a cognitive explanation: the "focusing illusion" limits the range of ideas we consider, and the "endowment effect" makes us overvalue ideas we already own.
+My natural tendency is to **go deep too early** **[EDIT: reverse this if it is not true of you]**. Once I like an idea, I start developing and defending it instead of looking for alternatives. Razzouk and Shute (2012) describe this as a typical novice pattern: less experienced designers tend to work depth-first and become fixated on early concepts, while experts tend to work breadth-first. Liedtka (2013) gives a cognitive explanation: the "focusing illusion" limits the range of ideas we consider, and the "endowment effect" makes us overvalue ideas we already own. The teaching team's feedback on our Week 5 ideation pointed the same way: many groups needed more ideas before evaluating, and brainwriting often had too few rounds.
 
-Good design practice builds in a rhythm between the two. Guilford (1967) distinguished divergent from convergent thinking, and our unit's process alternates between them at every stage. Team 14 show how this works: they went broad with brainwriting, scored the ideas individually against weighted criteria, narrowed down to three concepts (conversation cards, a co-creation workshop and a coaching scheme), and only then went deep through prototyping and testing (Team 14, 2024).
+Good design practice builds in a rhythm between the two. Guilford (1967) distinguished divergent from convergent thinking, and our unit's process alternates between them at every stage. As Dell'Era et al. (2020) put it, "the greater the number of ideas generated, the greater the chance of finding a good one". This week's lecture on abduction explained why going deep still needs a leap: choosing a direction is a "creative guess" about the best idea given what we know, not a proof (Kolko, 2010; Sætre and Van de Ven, 2021).
 
 **When to go broad:** at the start of a stage, when the problem is open and complex (Dorst, 2015); when the team keeps coming back to the same idea; and whenever ideas are cheap to generate. Osborn's (1953) rule "go for quantity" is most useful here.
 
 **When to go deep:** when there is evidence that a direction meets a real need; when we need to test feasibility or viability; when constraints are clear; and near a deadline, when refining one strong concept is worth more than ten rough ones.
 
-In Sprint 2 I am trying to work "broad, then deep, then broad again". **[EDIT: e.g. In Team B2 we generated around … ideas through brainwriting and SCAMPER, chose three with dot voting and a desirability–feasibility–viability check, and then went broad again on how our chosen concept could work.]**
+Brucks and Levav (2022) add a practical point about *where* to do each. Teams on video calls generated fewer creative ideas than teams meeting in person, but they were better at *selecting* the most creative idea. For Team B2, this suggests generating ideas face to face and doing at least the selection online.
+
+In practice, I now aim for "broad, then deep, then broad again". **[EDIT: e.g. In Team B2 we generated around … ideas through brainwriting, rolestorming and SCAMPER, used dot voting and a decision matrix to choose …, and then went broad again on how that concept could work in practice.]**
 
 # Check-in 8 (Week 8): Feedback and idea evaluation
 
 ## Q1. How have you experienced the feedback individually and in your teams? Are you able to respond positively, or are you resisting rework?
 
-> **[EDIT: describe the real feedback you received.]**
+> **[EDIT: keep the points that applied to Team B2, and add what you changed.]**
 
-I have received feedback in three ways during this unit: from classmates (the pair review of insights in Week 3 and the peer assessment in Week 4), from the teaching team (the 1-to-1 discussions in Week 4 and comments on our sprint work), and from within Team B2.
+The most useful feedback this term came from the teaching team's review of our Week 5 ideation work. It recognised real strengths: well-framed problem statements, user-centred HMWs, creativity in rolestorming, and teams building on each other's ideas in brainwriting. It also named clear weaknesses: insights that stayed descriptive rather than analytical, HMWs that were too broad or already implied a solution, too few ideas before evaluation, brainwriting with too few rounds, rolestorming where the role became the solution, concepts that were not concrete enough to evaluate, and uneven contribution within teams. **[EDIT: e.g. Several of these applied to Team B2, especially … and ….]**
 
-Honestly, my first reaction was not always positive. When we were told that **[EDIT: e.g. our Sprint 1 insight was still a description rather than an insight, or our Sprint 2 ideas were too close to existing solutions]**, the team's first response was defensive, because we had spent many hours on that work. I noticed the same reaction in myself. Liedtka (2013) calls this the "endowment effect": we overvalue what we already own, including our own ideas. The "IKEA effect" describes the same thing for things we have made ourselves (Norton, Mochon and Ariely, 2012).
+Honestly, our first reaction was partly defensive. We had worked hard on our ideas, and some of us felt they were already good enough. Liedtka (2013) calls this the "endowment effect": we overvalue what we already own, including our own ideas. The "IKEA effect" describes the same thing for things we have made ourselves (Norton, Mochon and Ariely, 2012). This week's prototyping lecture gave a simple rule for the same problem: "Don't fall in love with your prototype" (d.school, 2008).
 
-What helped us respond more positively was treating feedback like research data, something to make sense of rather than a judgement. We asked follow-up questions to understand the reasoning, then sorted the comments into "agree and act", "need to test" and "disagree, with reasons". This kept the discussion about the work rather than the people, which is the kind of "respectful candour" that Edmondson (2018) describes as the basis of psychological safety. **[EDIT: what you changed, and how it improved the work.]**
+What helped us respond positively was treating feedback like research data, something to make sense of rather than a judgement. We sorted the comments into "agree and act", "need to test" and "disagree, with reasons", which kept the discussion about the work rather than the people. This is the kind of "respectful candour" that Edmondson (2018) describes as the basis of psychological safety. **[EDIT: what you changed, e.g. we ran two more brainwriting rounds, rewrote our HMW around one specific user need, and turned our broad concept into a specific intervention.]**
 
-Individually, I accept written feedback more easily than feedback in front of the group, where I sometimes stay quiet even when I have a question. I am now trying to ask at least one clarifying question each time.
+Individually, I accept written feedback more easily than feedback in front of the group, where I sometimes stay quiet even when I have a question. In the Week 7 peer assessment, a classmate **[EDIT: what they said, e.g. noted that I described tools well but did not explain their limitations]**, and I am now working on that.
 
-The bigger lesson is about timing: rework hurts most when we have invested the most. Lean thinking suggests getting feedback early on low-fidelity versions, so that learning is cheap (Ries, 2011). In Sprint 3 I want to share rough work earlier, so that feedback becomes a routine rather than a verdict.
+The bigger lesson is about timing: rework hurts most when we have invested the most. Kingdon (2013) argues that the objective of experimenting is "to design the maximum number of 'learn and adapt loops' before locking in an investment". In Sprint 3 I want to share rough work earlier, so that feedback becomes a routine rather than a verdict.
 
 ## Q2. Why do we do idea evaluation as a team, and how have you found the idea evaluation tools?
 
-**Why as a team.** Evaluating ideas alone makes us vulnerable to our own biases. Liedtka (2013) lists several that affect idea selection, including "hypothesis confirmation bias" (looking only for evidence that supports an idea we like), the endowment effect, and the "planning fallacy" (underestimating cost and time). A team with different backgrounds catches more of these blind spots: for example, a teammate **[EDIT]** pointed out **[EDIT: an issue we had missed]**. Team evaluation also builds commitment, because people work harder on an idea they helped to choose (Lencioni, 2002), and it makes the decision transparent and easier to explain to tutors and stakeholders.
+**Why as a team.** Evaluating ideas alone makes us vulnerable to our own biases. Liedtka (2013) lists several that affect idea selection, including "hypothesis confirmation bias" (looking only for evidence that supports an idea we like), the endowment effect, and the "planning fallacy" (underestimating cost and time). A team with different backgrounds catches more of these blind spots: for example, a teammate **[EDIT]** pointed out **[EDIT: an issue we had missed]**. Team evaluation also builds commitment, because people work harder on an idea they helped to choose (Lencioni, 2002), and it makes the decision transparent to tutors and stakeholders. The Week 6 lecture added that a good evaluation session needs enough ideas, a balance between creativity and practicality, and clear criteria that prepare the team for prototyping.
 
 But team evaluation has its own risks: groupthink (Janis, 1972), the most confident voice dominating, and choosing ideas because they are popular or easy rather than valuable.
 
-**How I found the tools. [EDIT: keep the tools you used]**
+**How I found the three tools from Week 6 (Stickdorn et al., 2018). [EDIT: adjust to how you used them]**
 
-- **Desirability–feasibility–viability** (Brown, 2009), which we have used since the Week 1 mini-sprint, is simple and memorable. But without evidence, "feasible" and "viable" are often guesses.
-- **Dot voting** (Week 3 seminar) was quick and gave everyone a voice. It measures popularity rather than quality, and people are influenced by where others have placed their dots, so we started voting silently and at the same time.
-- **A weighted decision matrix**, the approach Team 14 used after brainwriting, forced us to agree criteria and weights before scoring, and scoring individually first reduced anchoring. Its weakness is false precision: the numbers look objective, but they are still judgements.
+- **Dot voting** was quick and inclusive and gave quieter members an equal voice. However, it measures popularity rather than quality, and people are influenced by where others have already voted, so we voted silently and at the same time. The "supervotes" variation gives the final say to decision-makers. That makes sense in an organisation, but in a student team without a formal leader it could hide power dynamics, so we did not use it.
+- **The idea portfolio** placed ideas on two axes, such as impact on the user against feasibility. It was the best tool for discussion, because it made trade-offs visible. Its risk is that the "low-hanging fruit" corner pushes teams towards safe, incremental ideas, so we followed the lecture's advice to try a second pair of criteria and keep a mix of short- and long-term ideas.
+- **The weighted decision matrix** forced us to agree criteria and weights before scoring, and scoring individually first reduced anchoring. Its weakness is false precision: the numbers look objective, but they are still judgements.
 
-My conclusion is that evaluation tools do not give us the answer; they structure the conversation. Their output should be a shortlist to test with users, not a final decision.
+My conclusion is that evaluation tools do not give us the answer; they structure the conversation. Their output should be a shortlist to prototype and test with users, not a final decision.
 
-# Check-in 9 (Week 9): Service design and journey mapping
+# Check-in 9 (Week 9): Service design, journey mapping and prototyping
 
 ## Q1. Watch Marc Stickdorn, "Doing is the Hard Part: How to Embed Service Design in Organizations". Reflect on what you have been learning about the Design Thinking Process. What are the topics and design process characteristics that you recognise?
 
 > **[EDIT: check each point against the video as you watched it.]**
 
-Stickdorn's talk (Stickdorn, 2019) connected strongly with what I have learned in this unit. I recognised five topics and characteristics.
+Stickdorn's talk (Stickdorn, 2019) connected strongly with what I have learned in this unit, especially now that Sprint 3 has moved us into prototyping. I recognised five topics and characteristics.
 
-**1. An iterative process.** He describes service design as research, ideation, prototyping and implementation, looping back many times. This maps closely onto our unit's process (Explore, Synthesise, Ideate & Prototype, Deliver) and onto my own experience: in Sprint 1 we kept returning to the data as our insights changed.
+**1. An iterative process.** He describes service design as research, ideation, prototyping and implementation, looping back many times. This maps onto our unit's process (Explore, Synthesise, Ideate & Prototype, Deliver) and onto my own experience: in Sprint 1 we kept returning to the data, and in Sprint 3 each round of testing sends us back to change the idea.
 
-**2. "Ideation is overrated; prototyping is underrated."** This was the point I recognised most. In the mini-sprint and Sprint 2 we generated many ideas quickly, but we learned the most when we made something tangible, even a one-page paper advert.
+**2. "Ideation is overrated; prototyping is underrated."** This was the point I recognised most. In Sprint 2 the teaching team's feedback said many concepts were still too broad to evaluate. In Sprint 3, building even a rough physical version made gaps visible within minutes. As Schrage puts it, "the value of prototypes resides less in the models themselves than in the interactions they invite" (cited in d.school, 2008).
 
-**3. Research-based rather than assumption-based work.** Stickdorn et al. (2018) distinguish assumption-based journey maps, which are a useful starting point, from research-based maps, which should guide decisions. This echoes Kolko's (2010) point that synthesis must be traceable to data.
+**3. Research-based rather than assumption-based work.** Stickdorn et al. (2018) distinguish assumption-based journey maps, a useful starting point, from research-based maps, which should guide decisions. Our Sprint 3 personas were openly described as teaching assumptions, so our maps were assumption-based: fine for learning, but not for real decisions.
 
-**4. Co-creation: "we are all designers".** Our unit introduction quoted Stickdorn's idea that everyone designs, but only some of us are aware of it. Service design is collaborative and has to involve staff and users; Team 14's co-creation workshop concept is one example.
+**4. Co-creation: "we are all designers".** Our unit introduction quoted Stickdorn's idea that everyone designs, but only some of us are aware of it. The *Cities Alive* report makes a similar case: children and carers should help to shape local places (Arup, 2017).
 
-**5. "Doing is the hard part": implementation.** This was the most challenging point for me. Most of our sprint work stops at insights, ideas or prototypes, but Stickdorn argues that the real difficulty is embedding change in an organisation's structures, processes and culture. The PastTimes data showed this: Tim Cole's *Reflecting the Past* worked, but within the National Trust it mainly reached existing visitors. Critics make a similar point, arguing that design thinking can stay at workshop level without changing the systems behind a problem (Iskander, 2018).
+**5. "Doing is the hard part": implementation and embedding.** Most of our sprint work stops at a prototype, but Stickdorn argues that the real difficulty is embedding change in an organisation's structures, processes and culture. Our Sprint 3 idea would depend on a "backstage" of councils, schools, maintenance teams and residents that a classroom prototype never touches (Foglieni et al., 2023). The PastTimes data showed the same problem: *Reflecting the Past* worked, but within the National Trust it mainly reached existing visitors. Critics argue that design thinking can stay at workshop level without changing the systems behind a problem (Iskander, 2018).
 
-Overall, I recognise the six principles of *This Is Service Design Doing*: human-centred, collaborative, iterative, sequential, real and holistic (Stickdorn et al., 2018). The one our work has shown least so far is "real": testing in the actual context, with real users.
+Overall, I recognise the six principles of *This Is Service Design Doing*: human-centred, collaborative, iterative, sequential, real and holistic (Stickdorn et al., 2018). The one our work has shown least is "real": testing in the actual context, with real users.
 
 ## Q2. The speaker in the video above talks about Customer Journey Mapping. You were asked to prepare such maps on week 8. Discuss briefly how you used this tool in your team. Talk about the role of this tool in your prototyping.
 
-> **[EDIT: I have assumed Sprint 3 continued the women-and-girls-in-sport topic. Replace the persona, stages and prototype with your team's real map.]**
+> **[EDIT: replace the bracketed idea, personas and findings with your team's real ones.]**
 
-**How we used it.** In Week 8 our team mapped the journey of our persona **[EDIT: e.g. a 14-year-old girl in Bristol who plays for a local football club and is thinking of quitting]**. The stages were: first experiences of sport (primary-school PE), joining a club, training and matches, the move to secondary school and puberty, a negative moment (a dismissive comment from a coach, or a friend leaving the team), and the decision to stay or drop out. For each stage we mapped actions, touchpoints (PE lessons, the coach, teammates, parents, kit, role models on social media), thoughts and feelings, pain points and opportunities, and drew an emotional curve (Kalbach, 2020).
+**How we used it.** In Sprint 3 our team chose **[EDIT: e.g. idea 08, "The Stay-Awhile Play Bench"]** from the 14 ideas developed from Arup's *Cities Alive* report (Arup, 2017). After writing the idea in capital letters, discussing how it might work and sketching it, we used the journey map/storyboard template to map how three personas would experience it step by step, with the actions and touchpoints at each stage. We chose **[EDIT: e.g. Leanne with Aisha (10) and Milo (2); June, who uses a wheelchair; and Sam, the nursery practitioner]**. Each journey ran from deciding to go out, through the route (including crossing a busy road), to arriving, using the idea and leaving.
 
-The map showed us things that our separate insights had not. The emotional low point was not a single event but a build-up of small moments: uncomfortable kit, a coach who seemed "uninterested", and then a friend quitting. That last moment matters because 63% of young women say they would not play sport without a friend (Team 14, 2024). The map also showed that the coach appears at almost every stage, which supported choosing coaches as a leverage point. Just as importantly, it aligned our team: it gave six people one shared picture instead of six separate views (Gibbons, 2018).
+Mapping several personas was the most valuable part, because their journeys conflicted. **[EDIT: adjust to your idea]** Leanne needs somewhere to sit while keeping Milo close and letting Aisha explore. June wants to join in, not watch from the edge. Sam needs several ways for a group of toddlers to take part at once. A single "average user" would have hidden these tensions. The map also showed that the experience starts long before the idea itself. Arup (2017) identifies the dominance of cars as one of the biggest barriers to children's independent mobility, so even the best bench is useless if families cannot get to it.
 
-**Its role in our prototyping:**
+**Its role in our prototyping.** The journey map was the bridge between the idea and the prototype:
 
-1. **It showed us *where* to prototype:** at the moment of highest risk, **[EDIT: e.g. the first weeks after moving to secondary school]**, rather than across the whole journey.
-2. **It showed us *what* to prototype:** a service experience across several touchpoints rather than a single object **[EDIT: e.g. a set of conversation cards for coaches, tested in a role-play]**. A prototype should be designed around the question you want it to answer (Houde and Hill, 1997).
-3. **It became our test script:** we walked testers through the journey stage by stage and noted where the prototype changed how they felt. **[EDIT: what you learned and changed.]**
+1. **It told us *what* to build.** As the Week 9 seminar suggested, we pulled out the tangible elements and interactions that needed testing **[EDIT: e.g. the bench height, the buggy bay and the wheelchair space]**, instead of trying to build everything.
+2. **It shaped our learning questions.** On IDEO's prototyping report card we wrote our top learning questions, success measures, testing method and assumptions before building (IDEO.org, n.d.). Each question came from a pain point on the map **[EDIT: e.g. "Can June sit beside the play area and still reach the puzzle?"]**.
+3. **It became our test script.** We built the prototype from recycled materials and acted out each persona's journey with another team, watching what people did rather than only asking whether they liked it (Vang and Lauff, 2025). **[EDIT: what you learned, and what you changed in your iteration.]**
 
-**Limitations.** Our map was partly assumption-based, built from the report and from proxy users rather than girls themselves, so it risks presenting one "average" girl. Rosenbaum, Otalora and Ramírez (2017) also warn that journey maps are often built from internal assumptions and show an idealised path. Next time, I would co-create the map with real users before prototyping.
+**Limitations.** Our maps were assumption-based: the personas are fictional, and our testers were classmates, not families or children. Testing with children would also raise ethical questions, the same constraint Team 14 faced with under-18s. The next step would be to walk the real route with real families before building anything more permanent.
 
 # References
 
@@ -288,9 +292,11 @@ Allen, C. (2020) *Beyond the Early Adopter: Widening the Appeal for Virtual Real
 
 American Society for Quality (2023) *Affinity diagram*. Available at: https://asq.org/quality-resources/affinity (Accessed: [EDIT: date]).
 
+Arup (2017) *Cities Alive: Designing for Urban Childhoods*. London: Arup.
+
 Bacigalupo, M., Kampylis, P., Punie, Y. and Van den Brande, G. (2016) *EntreComp: The Entrepreneurship Competence Framework*. Luxembourg: Publication Office of the European Union.
 
-Brown, T. (2009) *Change by Design: How Design Thinking Transforms Organizations and Inspires Innovation*. New York: HarperBusiness.
+Brucks, M.S. and Levav, J. (2022) 'Virtual communication curbs creative idea generation', *Nature*, 605(7908), pp. 108–112.
 
 BSI (2019) *BS ISO 56002:2019 Innovation management – Innovation management system – Guidance*. London: British Standards Institution.
 
@@ -299,6 +305,8 @@ Buchanan, R. (1992) 'Wicked problems in design thinking', *Design Issues*, 8(2),
 Carlgren, L. and BenMahmoud-Jouini, S. (2022) 'When cultures collide: what can we learn from frictions in the implementation of design thinking?', *Journal of Product Innovation Management*, 39(1), pp. 44–65.
 
 Cooper, A. (1999) *The Inmates Are Running the Asylum*. Indianapolis, IN: Sams.
+
+d.school (2008) *Design for Agile Aging: prototyping* [handout]. Stanford, CA: Hasso Plattner Institute of Design at Stanford. Available at: https://hci.stanford.edu/courses/agile/handouts/prototyping.pdf (Accessed: [EDIT: date]).
 
 Dell'Era, C., Magistretti, S., Cautela, C., Verganti, R. and Zurlo, F. (2020) 'Four kinds of design thinking: from ideating to making, engaging, and criticizing', *Creativity and Innovation Management*, 29(2), pp. 324–344.
 
@@ -314,9 +322,9 @@ Edmondson, A. (1999) 'Psychological safety and learning behavior in work teams',
 
 Edmondson, A.C. (2018) *The Fearless Organization: Creating Psychological Safety in the Workplace for Learning, Innovation, and Growth*. Hoboken, NJ: Wiley.
 
-Gamman, L. and Pascoe, T. (2004) 'Design out crime? Using practice-based models of the design process', *Crime Prevention and Community Safety*, 6(4), pp. 37–56.
+Foglieni, F., Leoni, F., Cipriani, L. and Maffei, S. (2023) 'From ideas to policies, through places: service design-driven prototyping guidelines for urban regeneration', *Linköping Electronic Conference Proceedings*, 203, pp. 222–241.
 
-Gibbons, S. (2018) *Journey mapping 101*. Nielsen Norman Group. Available at: https://www.nngroup.com/articles/journey-mapping-101/ (Accessed: [EDIT: date]).
+Gamman, L. and Pascoe, T. (2004) 'Design out crime? Using practice-based models of the design process', *Crime Prevention and Community Safety*, 6(4), pp. 37–56.
 
 Gibbs, G. (1988) *Learning by Doing: A Guide to Teaching and Learning Methods*. Oxford: Further Education Unit, Oxford Polytechnic.
 
@@ -324,15 +332,13 @@ Godin, B. (2015) *Innovation: A Conceptual History of an Anonymous Concept*. Pro
 
 Guilford, J.P. (1967) *The Nature of Human Intelligence*. New York: McGraw-Hill.
 
-Houde, S. and Hill, C. (1997) 'What do prototypes prototype?', in Helander, M., Landauer, T.K. and Prabhu, P. (eds) *Handbook of Human-Computer Interaction*. 2nd edn. Amsterdam: Elsevier, pp. 367–381.
+IDEO.org (n.d.) *Prototyping report card* [method worksheet]. Design Kit. Available at: https://www.designkit.org (Accessed: [EDIT: date]).
 
 Innovate UK (2020) *Design in Innovation Strategy 2020–2024*. Available at: https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/910246/InnovateUK_DesignStrategy_Web-Enabled.pdf (Accessed: [EDIT: date]).
 
 Iskander, N. (2018) 'Design thinking is fundamentally conservative and preserves the status quo', *Harvard Business Review*, 5 September. Available at: https://hbr.org/2018/09/design-thinking-is-fundamentally-conservative-and-preserves-the-status-quo (Accessed: [EDIT: date]).
 
 Janis, I.L. (1972) *Victims of Groupthink*. Boston, MA: Houghton Mifflin.
-
-Kalbach, J. (2020) *Mapping Experiences: A Complete Guide to Customer Alignment through Journeys, Blueprints, and Diagrams*. 2nd edn. Sebastopol, CA: O'Reilly.
 
 Katzenbach, J.R. and Smith, D.K. (1993) *The Wisdom of Teams: Creating the High-Performance Organization*. Boston, MA: Harvard Business School Press.
 
@@ -341,6 +347,8 @@ Kelley, T. and Kelley, D. (2013) *Creative Confidence: Unleashing the Creative P
 Kimbell, L. (2011) 'Rethinking design thinking: Part I', *Design and Culture*, 3(3), pp. 285–306.
 
 Kimbell, L. (2014) *The Service Innovation Handbook*. Amsterdam: BIS Publishers.
+
+Kingdon, M. (2013) *The Science of Serendipity: How to Unlock the Promise of Innovation*. Chichester: Wiley.
 
 Kolko, J. (2010) 'Abductive thinking and sensemaking: the drivers of design synthesis', *Design Issues*, 26(1), pp. 15–28.
 
@@ -366,9 +374,7 @@ Pourdehnad, J., Wexler, E.R. and Wilson, D.V. (2011) 'Integrating systems thinki
 
 Razzouk, R. and Shute, V. (2012) 'What is design thinking and why is it important?', *Review of Educational Research*, 82(3), pp. 330–348.
 
-Ries, E. (2011) *The Lean Startup*. New York: Crown Business.
-
-Rosenbaum, M.S., Otalora, M.L. and Ramírez, G.C. (2017) 'How to create a realistic customer journey map', *Business Horizons*, 60(1), pp. 143–150.
+Sætre, A.S. and Van de Ven, A. (2021) 'Generating theory by abduction', *Academy of Management Review*, 46(4), pp. 684–701.
 
 Simon, H.A. (1969) *The Sciences of the Artificial*. Cambridge, MA: MIT Press.
 
@@ -383,5 +389,7 @@ Taylor, D.W., Berry, P.C. and Block, C.H. (1958) 'Does group participation when 
 Team 14 (2024) *So...What's the Problem? The Unjust System Pushing Women and Girls out of Sport*. Demonstrator project report. Centre for Innovation and Entrepreneurship, University of Bristol [provided on Blackboard].
 
 [EDIT: authors] (2024) *[EDIT: title of the PastTimes report]*. Sprint 1 research data. Centre for Innovation and Entrepreneurship, University of Bristol [provided on Blackboard].
+
+Vang, P.C. and Lauff, C. (2025) 'Understanding prototype testing: how student designers structure sessions and ask questions with stakeholders', *Proceedings of the Design Society*, 5, pp. 3291–3300.
 
 Weick, K.E., Sutcliffe, K.M. and Obstfeld, D. (2005) 'Organizing and the process of sensemaking', *Organization Science*, 16(4), pp. 409–421.
