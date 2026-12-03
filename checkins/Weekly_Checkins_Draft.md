@@ -1,178 +1,198 @@
 ---
-title: "Weekly Assessment Check-ins: Innovation Tools and Methods"
+title: "Weekly Assessment Check-ins: INOVM0024 Tools and Methods for Innovation"
 subtitle: "Supporting document for Assessment 2: Individual Presentation"
 ---
 
-**Name:** [EDIT] | **Student number:** [EDIT] | **Team:** [EDIT]
+**Name:** [EDIT] | **Student number:** [EDIT] | **Sprint 2 team:** B2
 
-> **Draft note (delete before submitting):** Text marked **[EDIT: …]** is a detail only you can confirm: what your team actually did, what feedback you got, your own preferences. Replace it with what really happened. You will be questioned on these moments in the Q&A, so every example must be true. The interviewee is anonymised as "Interviewee A".
+> **Draft note (delete before submitting):** Text marked **[EDIT: …]** is a detail only you can confirm: what your team actually did, what feedback you got, your own preferences. Replace it with what really happened. You will be questioned on these moments in the Q&A, so every example must be true.
 
-**Project context.** Our team explored how international postgraduate students find and use support during their first months at university **[EDIT: check which sprint(s) this applies to]**. A key source was an in-depth interview with Interviewee A **[EDIT: role]**, which we synthesised into an affinity diagram with six themes **[EDIT: insert the affinity diagram as Figure 1, with the interviewee's name removed unless you have consent to share it]**.
+**My sprints at a glance.**
 
-# Check-in 1: Starting point
+- **Mini-sprint (Week 1):** rapid design challenge, a new snack for people working or studying from home.
+- **Sprint 1 (Weeks 2–4):** synthesis of research data from *PastTimes*, a Bristol project on making history engaging for adults, ending with insights and How Might We (HMW) questions.
+- **Sprint 2 (Weeks 5–7):** idea generation and evaluation with Team B2 **[EDIT: confirm the brief. I have assumed it built on Team 14's "So...what's the problem?" report on women and girls in sport]**.
+- **Sprint 3 (Weeks 8–10):** prototyping and delivery **[EDIT: brief]**.
+
+# Check-in 1 (Week 1): Starting point
 
 ## Q1. What does "innovation practice" mean to me at the start of this unit?
 
-At the start of this unit I thought of innovation mainly as a new idea, usually a technological one such as an app or a new product. If I am honest, I used "innovation" and "creativity" almost as synonyms, and I imagined innovation coming from talented individuals who suddenly have a breakthrough. "Practice" was the word I had thought about least. I did not see innovation as something you practise, like a skill, but as something that happens if you are creative enough.
+Before this unit, I understood innovation mainly as new technology or a clever new product, created by talented individuals or by the R&D departments of large companies. If I am honest, I used "innovation" and "creativity" almost as synonyms, and I had never thought of innovation as a *practice*: something you can learn and get better at through repeated methods.
 
-The first session started to unsettle this view. Defining innovation as "the implementation of value-adding ideas" separates creativity (having original ideas) from innovation (making them work for someone). The desirability–feasibility–viability lens (Brown, 2009) showed me that a new idea is not innovative unless people want it, it can be delivered, and it can be sustained. Tidd and Bessant's (2013) "4Ps" (product, process, position and paradigm innovation) also made me realise that innovation does not have to be a product. Changing how a service is delivered, for example how a university supports new students, counts too.
+The first lecture challenged this in two ways. First, Godin's (2015) conceptual history showed me that the meaning of innovation is not fixed. In 1548 Edward VI punished "innovators", while today innovation is treated almost as "the panacea to every socioeconomic problem". My own definition is also shaped by its time and context. Second, the definitions we discussed moved from innovation as an *outcome* to innovation as a *capability*. EntreComp describes it as "the capacity to act upon opportunities and ideas to create value for others" (Bacigalupo et al., 2016), and ISO 56002 frames it as a professional practice of responding to changing conditions and drawing on people's knowledge and creativity, inside and outside an organisation (BSI, 2019). Innovate UK's design strategy added a point I had never considered: the benefits of new technology are only realised if people adopt and use it, so the success of any new idea "depends on human behaviour and decisions" (Innovate UK, 2020).
 
-So my working definition at the start is: *innovation practice is a repeatable way of working that turns an understanding of people's problems into ideas that are implemented and create value.* I expect "practice" to mean methods, habits and teamwork that can be learned, rather than relying on talent. My aim for the unit is to test whether this definition still holds once I use the tools in the sprints.
+So my working definition at the start is: *innovation practice is a repeatable, people-centred way of working that turns an understanding of a problem into ideas that are tested, adopted and create value for others.* "Practice" now means methods, habits and collaboration that can be learned. My aim for the unit is to test whether I can actually do this, rather than only define it.
 
 ## Q2. Which model or idea introduced this week challenged or inspired my current understanding of design thinking?
 
-The idea that challenged me most was the contrast between the Design Council's Double Diamond (Design Council, 2019) and Damien Newman's "design squiggle" (Newman, 2010).
+The idea that challenged me most was Dorst's (2015) description of the problems that design thinking is needed for: problems that are **open** (no clear boundaries), **complex** (many elements and relationships), **dynamic** (changing over time) and **networked** (spread across organisations). Before this, I saw design thinking as a set of creative techniques, such as brainstorming and sticky notes, for generating ideas. Dorst made me see it as a response to a particular kind of problem, one that cannot be solved simply by analysing harder, because the problem itself is not yet clear.
 
-The Double Diamond inspired me because it gives design thinking a clear structure: two rounds of divergent and convergent thinking, first to understand the problem (Discover, Define) and then to develop a response (Develop, Deliver). The most useful point for me was that the whole first diamond is about the problem, not the solution. I tend to jump to answers quickly, so a model that tells me to stay in the problem space for half of the process was an important correction.
+The rapid design challenge made this concrete. In one workshop we went through the unit's whole innovation process (Explore, Synthesise, Ideate & Prototype, Deliver) to design a snack for people working from home. What surprised me was where the value came from. The key step was not generating ideas but turning two short interviews into an insight and a problem statement: "[user] needs a way to [outcome] because [reason]". Once the problem was framed, ideas came quickly, and the desirable–feasible–viable questions helped us choose one to turn into a one-page paper advert. **[EDIT: add one real detail, e.g. your group's insight or the advert you made.]**
 
-The squiggle, however, challenged the tidy look of the diamond. Newman shows the early stage of design as messy and uncertain, only becoming clear and focused towards the end. Putting the two together, I understood that the Double Diamond is a map rather than a set of instructions. The Design Council's evolved version now includes arrows looping back between stages, which suggests that even its authors see the original shape as too linear, a limitation also noted in our pre-class material. Kimbell (2011) goes further, arguing that design thinking is often presented as a neat, universal method, while real design practice is situated and much messier.
+The readings made me more critical. Razzouk and Shute (2012) define design thinking as "an analytic and creative process" of experimenting, prototyping, gathering feedback and redesigning, which is much broader than idea generation. Micheli et al. (2019) show that the term is used in so many ways that it risks "construct collapse", which matched the wide range of definitions in the lecture, from IDEO to IBM. I also noticed the limits of the mini-sprint itself. Two four-minute interviews gave us a quick insight but probably a shallow one. As a demonstration it worked well, but it showed me how easily design thinking can become superficial if research is rushed.
 
-This changed what I expect from the sprints. Instead of worrying when the team feels lost, I now see uncertainty in the early stages as normal and even necessary. The question I am taking forward is: how will we know when we have converged enough to move on?
+The question I took forward was: how much understanding is "enough" before moving from the problem to ideas?
 
-# Check-in 2: Synthesis
+# Check-in 2 (Week 2): Synthesis
 
 ## Q1. Please discuss your reading from this week or Resources on Blackboard on the topic of Synthesis. List the resources you read/watched and the major takeaways or learnings for you from each.
 
 **1. Kolko, J. (2010) "Abductive thinking and sensemaking: the drivers of design synthesis".**
-Kolko describes synthesis as a sensemaking process in which designers organise, prune and filter research data to produce new meaning. *Takeaway:* insights are not "found" in the data; they are constructed through abductive reasoning, by proposing the best possible explanation of what we observed. He also stresses externalising the data on walls or boards so that a team can see and manipulate it together. This explained why synthesis felt uncomfortable: it needs judgement, not just sorting.
+Kolko describes synthesis as "an abductive sensemaking process" in which designers "organize, manipulate, prune, and filter gathered data into a cohesive structure". *Takeaways:* (a) synthesis only looks like magic when the process is not documented or shared, so it can be structured and repeated; (b) externalising data on a wall lets a team see everything at once and uncover hidden connections; (c) his three actions, prioritising, judging and forging connections, gave me a practical way into a large dataset.
 
-**2. Pernice, K. (2018) "Affinity diagramming for collaboratively sorting UX findings and design ideas" (Nielsen Norman Group).**
-A practical guide: one observation per note, group bottom-up instead of starting with fixed categories, and name groups only after clustering. *Takeaway:* the method is deliberately collaborative, so the team builds a shared understanding while it analyses the data.
+**2. Allen, C. (2020) *Beyond the Early Adopter: Widening the Appeal for Virtual Reality* (Limina Immersive and PEC).**
+The lecture used this as an example of good insights. *Takeaway:* the industry assumed that the main barriers to VR were price and clunky hardware, but Limina's focus groups and sales data showed that the real barriers were **time** and **identity**. Discount codes were rarely used (7 out of around 250 tickets on one weekend), and audiences said things like "technology can make you feel stupid". A good insight gives a new understanding that overturns an assumption, and it leads naturally to HMW questions such as "How might we reassure people that you don't need to be a 'techie'?".
 
-**3. IDEO.org (2015) *The Field Guide to Human-Centered Design* (Find Themes, Create Insight Statements, How Might We).**
-*Takeaway:* synthesis has a sequence: themes, then insight statements, then "How might we…?" questions. A theme names a topic; an insight explains *why* something matters to the user; the HMW question turns it into an opportunity for ideation.
+**3. Patterns versus insights (adapted from Kimbell, 2014) and the pyramid of deliverables (Dykes, 2016).**
+*Takeaway:* patterns describe *what is happening*, often in numbers; insights explain *what it means*, often through stories, and interpretation is a collective process. Raw data stays in the team's files; insights and concepts are what we report.
 
-**4. Braun, V. and Clarke, V. (2006) "Using thematic analysis in psychology".**
-Although this is an academic research method, it helped me see that themes do not simply "emerge"; the researcher actively shapes them. *Takeaway:* I need to be reflexive about my own assumptions. As an international student myself, I can easily read my own experience into the data.
+**4. Methods: clustering and affinity diagramming (Stickdorn et al., 2018; American Society for Quality, 2023) and concept mapping (Smith, 2021).**
+*Takeaway:* affinity diagrams group what is *similar*; concept maps show *relationships*, hierarchy and process. Used together, they move data from a pile of notes towards an explanation.
 
-**Applying this.** We used an affinity diagram to synthesise our interview with Interviewee A, producing six themes: short courses and adjustment; housing, scams and money; everyday wellbeing and belonging; finding help; language, trust and help-seeking; and a clear first contact. We kept interview timestamps on every cluster, so each theme can be traced back to the evidence.
+**Applying this.** In the seminar we read the appendices of the PastTimes report, marked highlights on sticky notes with four tags (Surprise, Pain/Barrier, Value/Motivation, Question), grouped them into themes, and then reorganised the themes into a concept map before writing our first insight.
 
-## Q2. What is the no.1 thing you learned about synthesis this week? Why was that important? How might you apply this knowledge in the future?
+## Q2. What is the no.1 thing you learned about synthesis this week? Why was that important? How might you apply this knowledge in the future (e.g. in which type of projects)?
 
-The most important thing I learned is that **a theme is not an insight**. Our first affinity diagram produced labels such as "Housing, scams and money" and "Finding help". They were accurate, but they only described *what* Interviewee A talked about. They did not explain *why* it mattered or what was surprising.
+The most important thing I learned is that **a theme is not an insight**. Our first clusters had labels such as "VR experiences", "museums" and "storytelling". They were accurate, but they described the data instead of explaining it, and they failed the "test of a good insight": they did not describe a need or behaviour, and they gave us no new understanding.
 
-The real insight came when we looked across the clusters. Interviewee A listed many existing services (personal tutors, the Students' Union, Money Advice, Nightline, and even Mandarin- and Cantonese-speaking counsellors) but described some of them as little known. She also mentioned the stigma around mental health in some cultures, including her own. Together, this suggested that the problem is not a lack of support but that support is **invisible, and feels risky, at the moment students need it**. Students on one-year courses also have very little time to discover services by trial and error. Using the d.school point-of-view format (Hasso Plattner Institute of Design at Stanford, 2010), we wrote: *"A newly arrived international postgraduate needs a safe, obvious first point of contact, because on a one-year course they have no time to find support by trial and error, and stigma makes them hesitate to ask."* **[EDIT: replace with your team's actual insight statement]**
+The insight came when we connected sources instead of reading them one by one. The survey showed that 94% of history students had heard history called "boring" or "irrelevant", yet the target users were adults who are *curious* about history but do not engage with it. The auto-ethnographies described VR as disorientating and isolating, and Wake the Tiger as exciting once but with little reason to return. Tim Cole's interview showed that *Reflecting the Past* used short three-minute pieces but mainly added value for existing visitors rather than drawing in new ones. Historians advised: "Make it snappy. Make it fun and make it inquisitive." Reading this next to the Limina report (Allen, 2020), we began to see that the barrier was not a lack of interest. It was the perceived risk of spending precious leisure time on something that does not feel like it is "for people like me". **[EDIT: replace with your team's actual insight statement.]**
 
-This was important because synthesis is the bridge between research and ideation (Kolko, 2010). Without it, we would have generated ideas from the topic list, probably "more services", which would repeat what already exists. I also learned its limit: our insight rests mainly on one interview, so it is a hypothesis to test, not a fact.
+This was important because synthesis is the bridge between research and design (Kolko, 2010). It also taught me to be critical of the data itself. We were synthesising another team's research, and their research question already assumed that the answer would use "interactive and/or immersive learning methods". Second-hand data carries the original team's framing, and we could not ask participants follow-up questions.
 
-In the future I would apply this to any project with qualitative data, such as public-service design, UX research or employee-experience projects. Before calling any cluster an insight, I will ask "so what?" and check whether it explains behaviour rather than just naming a topic.
+In future, whenever I inherit research, for example in consultancy or when working with an organisation's existing customer data, I will first "interrogate the brief" and check what assumptions are built into the data. I will also ask "so what?" of every cluster before calling it an insight.
 
-# Check-in 3: Personas and team collaboration
+# Check-in 3 (Week 3): Insights, HMWs and teamwork
 
 ## Q1. Please discuss your reading from this week (on Personas or the Synthesis stage in general). List some of the resources you read/watched and the major takeaways or learnings for you from each.
 
-**1. Cooper, A. (1999) *The Inmates Are Running the Asylum*.** Cooper introduced personas as precise archetypes of users built from research. *Takeaway:* design for a specific person rather than an "elastic user" whom the team can stretch to fit any idea. This was useful for us because "international students" is far too broad a group to design for.
+**1. Weick, K.E., Sutcliffe, K.M. and Obstfeld, D. (2005) "Organizing and the process of sensemaking".**
+Sensemaking means "turning circumstances into a situation that is comprehended explicitly in words and that serves as a springboard into action". *Takeaways:* sensemaking prioritises plausibility over accuracy; the story is redrafted until it explains more of the data; and meaning is socially constructed, so a diverse team is a cognitive advantage. Together with the lecture on cognitive schemas, this gave me the question I now ask in every synthesis: "What are we noticing, and what are we *not* noticing?"
 
-**2. Pruitt, J. and Adlin, T. (2006) *The Persona Lifecycle*.** *Takeaway:* personas only work if they are grounded in data and actually used in decisions; otherwise they become decorative posters. They recommend linking persona details back to their data sources, which our timestamped affinity diagram made possible.
+**2. Simon, H.A. (1969) *The Sciences of the Artificial* and Dorst, K. (2015) *Frame Innovation*.**
+Simon describes design as devising "courses of action aimed at changing existing situations into preferred ones". *Takeaway:* an insight reveals *what is*; an HMW question creates a frame for *what could be*. Dorst's frame formula ("if the problem situation is approached as if it is…, then…") showed me that the frame decides which solutions are even possible.
 
-**3. Harley, A. (2015) "Personas make users memorable for product team members" (Nielsen Norman Group).** *Takeaway:* the main value of a persona is shared empathy and a common reference point for team decisions ("would our persona actually use this?").
+**3. Gamman, L. and Pascoe, T. (2004) "Design out crime? Using practice-based models of the design process".**
+Design Against Crime reframed crime victims as "fashion victims", which led to the Karrysafe range of anti-theft bags designed to look good rather than "criminal". *Takeaway:* reframing the user or the problem opens a completely different solution space. Practice-based design also *shows* people solutions through prototypes, rather than only telling them.
 
-**4. Marsden, N. and Haag, M. (2016) "Stereotypes and politics: reflections on personas".** This was the most critical reading. Personas can reproduce stereotypes, because designers fill gaps in the data with their own assumptions. This was a real risk for us: it would have been easy to create a "Chinese student who does not seek help because of their culture" persona, which would be a stereotype rather than an insight, and potentially disrespectful.
+**4. Personas and user segmentation (Cooper, 1999; Marsden and Haag, 2016).**
+The PastTimes report used a 1–10 "persona scale" based on people's attitude to history rather than demographics, and focused on users rated 5–6: curious but not actively engaging. *Takeaway:* defining users by attitude and behaviour helps avoid the stereotypes that Marsden and Haag warn personas can reproduce. However, a single self-reported scale is a thin basis for a persona, so it needs behavioural evidence as well.
 
-**5. Christensen, C.M. et al. (2016) "Know your customers' 'jobs to be done'".** *Takeaway:* circumstances explain behaviour better than demographics. This helped us build our persona around situations (the first six weeks, a deposit request from an unknown landlord, a low mood with no idea where to turn) rather than around nationality.
+**5. Critiques of HMW questions (lecture, drawing on Kimbell, 2011, and Buchanan, 1992).**
+HMWs can push teams into solution mode too early, flatten users' experiences into upbeat phrases, hide assumptions about who "we" are, and assume every problem is solvable. *Takeaway:* HMWs are a useful bridge to ideation, but I should check each one for hidden assumptions.
 
-**Applying this.** Our persona, **[EDIT: name, age, course, home country]**, is a one-year MSc student juggling part-time work and study, who does not know where to go first when problems pile up. We kept nationality in the background and focused on the circumstances found in our data.
+## Q2. Think about how your group worked together these couple of weeks during the synthesis stage. What worked well, and what made it effective? What challenges did you encounter? How might you approach these challenges differently in your next group meeting?
 
-## Q2. Think about how your group worked together during the synthesis stage. What worked well, and what made it effective? What challenges did you encounter? How might you approach these challenges differently in your next group meeting?
+**What worked well.** The device-free workshops helped us more than I expected. Without laptops, everyone worked on the same physical board, which made the data visible to all of us and gave us shared ownership of the clusters (Stickdorn et al., 2018). The four tags gave us a common language, and splitting the appendices between pairs meant we covered the whole report quickly. Giving each other feedback with the "test of a good insight" checklist kept criticism focused on the criteria rather than on the person. Our different backgrounds **[EDIT: e.g. disciplines or countries]** were an advantage: each of us noticed different things in the same data, which is what Weick et al. (2005) mean by diversity as a cognitive advantage.
 
-**What worked well.** Working visually on a shared board **[EDIT: Miro / physical wall]** worked best. We started with silent clustering, where everyone moved notes on their own before any discussion. This gave quieter members, including non-native English speakers like me, an equal voice, and it avoided "production blocking", where one person speaking stops other people's ideas from entering the discussion (Diehl and Stroebe, 1987). Keeping timestamps on each cluster was also effective: when we disagreed about what Interviewee A meant, we could replay the recording instead of arguing from memory. Our mixed backgrounds **[EDIT: e.g. countries/disciplines]** helped too, because each of us noticed different things in the same data.
+**Challenges. [EDIT: adjust to what really happened]**
 
-**Challenges. [EDIT: adjust to what really happened]** Our main challenge was decision-making. Naming clusters and choosing which insight to take forward took much longer than expected, because we had no agreed way to close a discussion. Some members wanted to move quickly to the interviewee's own suggestion of a support hub, while others felt we were taking one person's solution at face value. Coordination was also difficult: we relied on group-chat messages that were easy to miss, and not everyone had prepared before meetings. Looking back, this was the "storming" stage (Tuckman, 1965): uncomfortable, but a normal stage of team development rather than a sign that the team was failing.
+- *Communication:* without translation tools, some of us, including me, needed more time to express ideas in English, so the most fluent speakers shaped the discussion.
+- *Decision-making:* we spent a long time debating which cluster mattered most, with no agreed way to close a discussion. Dot voting for our top three HMWs felt rushed, and the most popular ideas won rather than the best-evidenced ones.
+- *Jumping to solutions:* because the PastTimes data already focused on immersive technology, some members wanted to go straight to a VR idea before our insight was clear.
+- *Coordination:* outside class we relied on group-chat messages that were easy to miss.
 
 **What I would do differently in our next meeting:**
 
-- Agree a decision rule before we start, for example a time-box followed by a silent dot vote, with the reasons written down.
-- Rotate a facilitator who keeps time and checks that everyone has spoken.
-- End every meeting with a written list of actions, owners and deadlines in one shared document, not in the chat.
-- Separate "what the data says" from "what we would like to build", so that a favourite solution does not drive the synthesis.
+- Start with a few minutes of silent writing before every discussion, so that everyone's ideas are on the board before the most fluent speakers take over.
+- Agree a decision rule in advance, for example a time-box and then voting against stated criteria, with the reasons written down.
+- Add a regular "What are we not noticing?" round, where each person names one thing the group might be ignoring.
+- Keep one shared action list with owners and deadlines, rather than relying on the chat.
 
-# Check-in 4: Making sense of data, and skills to strengthen
+# Check-in 4 (Week 4): Making sense of data, and preparing for the assessment
 
 ## Q1. Which tools or methods discussed this or last week helped you make sense of your data? What made them effective or challenging to use?
 
-Three tools helped most. **[EDIT: keep only the ones you used]**
+Four tools helped me make sense of the PastTimes data. **[EDIT: keep the ones you used]**
 
-**Affinity diagramming** (Pernice, 2018) was the most effective. Building it bottom-up stopped us forcing the interview into categories decided in advance, and the board made the whole interview visible at once. It was challenging in two ways. First, deciding the level of detail for each note: when we paraphrased too much, we lost Interviewee A's tone, especially on sensitive topics such as stigma. Second, our first clusters were organised by *topic* (housing, health) rather than *meaning*, so they described the interview instead of interpreting it.
+**1. Tagging and affinity diagramming** (American Society for Quality, 2023; Stickdorn et al., 2018). *Effective:* fast, visual and collaborative. Tagging notes as Surprise, Pain, Value or Question made us notice tensions rather than just topics. *Challenging:* the data was second-hand, so we could not check what participants meant, and our first clusters were grouped by topic rather than by meaning.
 
-**Empathy mapping** (Says / Thinks / Does / Feels; Gray, Brown and Macanufo, 2010) helped us separate what Interviewee A actually said from what we were inferring. The challenge is that the "Thinks" and "Feels" sections invite speculation, so we marked inferred notes in a different colour.
+**2. Concept mapping** (Smith, 2021). *Effective:* it showed relationships that the clusters hid, for example a chain from negative school experiences ("history is boring") to adults who are curious but do not engage. *Challenging:* arguing about which arrows belonged where was slow, but those arguments were where the real sensemaking happened (Weick et al., 2005).
 
-**Connecting the clusters** turned out to be the key step. When we drew arrows between themes, we saw a chain: high upfront rent and guarantor rules create money pressure, which pushes students into part-time work, which leaves less time for friendships, which increases isolation and affects wellbeing. This was my first real use of systems thinking (Meadows, 2008): the problems are interconnected, so improving one service in isolation may not help.
+**3. Systems thinking tools from this week: the iceberg model and the ERAF diagram.** Using the iceberg model (Donella Meadows Project, 2024), the *event* was adults not engaging with history; the *pattern* was that most history students had heard it called boring; the *structures* included exam-focused teaching, permanent exhibitions that rarely change, and expensive, limited VR equipment; and the *mental model* was "history is for academics, not for people like me". This connected directly to the identity barrier in the Limina report (Allen, 2020). The ERAF diagram (Kumar, 2012) helped us map entities (adults, schools, museums, creative technologists, funders) and the flows between them. It made one gap visible: projects such as *Reflecting the Past* mostly reached existing visitors, with no clear flow towards new audiences.
 
-Overall, the tools were effective because they made our reasoning visible and shareable. Their limitation is that they structure thinking but do not do it for us (Kolko, 2010), and with a small dataset a neat diagram can make findings look stronger than they are. Next time I would triangulate with a second source, such as more interviews or published research on international student wellbeing (Sawir et al., 2008; Forbes-Mewett and Sawyer, 2016).
+**4. The "test of a good insight" checklist.** The simplest tool, but the most useful for deciding whether we had finished synthesising.
 
-## Q2. Which skills do you feel you need to strengthen between now and December to perform confidently in the individual assessment?
+*Overall,* these tools were effective because they made our reasoning visible (Kolko, 2010). The systems tools also corrected a weakness of design thinking highlighted in the lecture: its focus on individual users can neglect the wider system (Pourdehnad, Wexler and Wilson, 2011). The challenge is that maps can become impressive but not actionable, so each map needs to end in an insight or an opportunity.
 
-Thinking about the individual presentation, four skills stand out.
+## Q2. Which skills do you feel you need to strengthen between now and December to perform confidently in this assessment (for example, academic communication, synthesis of ideas, reflection on group work)?
 
-**1. Spoken academic communication in English.** I can explain ideas well in writing, but speaking for five minutes without a script and then answering unexpected questions is harder in my second language. I need to explain concepts concisely and use terminology accurately without sounding memorised.
-*Action:* practise explaining one key moment a week out loud in under 90 seconds, record myself, and do a mock Q&A with a classmate. I will also attend the university's academic language and study skills workshops.
+This week's seminar, where we assessed each other against the marking criteria, showed me clearly where I need to improve. **[EDIT: adjust to your experience in the peer assessment]**
 
-**2. Critical evaluation rather than description.** My check-ins so far mostly say what a tool is and what we did with it. The marking criteria ask for evaluation: limitations, suitability and evidence.
-*Action:* for each tool I have used, write one line on when it works, one on its limitations, and one supporting source (for example, Marsden and Haag (2016) on the risks of personas).
+**1. Speaking clearly and confidently without notes.** When a partner asked me "Why is the synthesis stage important in design thinking?", I knew the answer but found it hard to explain concisely out loud in English.
+*Action:* practise answering the example questions in under 90 seconds, record myself, and do mock Q&As with classmates.
 
-**3. Synthesis of ideas across the unit.** I need to connect the separate weeks into one story of how my practice developed, rather than presenting nine separate topics.
-*Action:* create a one-page timeline of my key moments, showing the concept, the project decision it shaped, and what changed in my thinking.
+**2. Knowledge and understanding of the core theories.** The criterion specifically names design thinking, systems thinking and frame creation. I can describe each one, but I need to link them to decisions we made in the sprints.
+*Action:* prepare one sprint example for each theory, for example the iceberg model in Sprint 1.
 
-**4. Reflecting honestly on group work.** It is easy either to describe teamwork only positively or to blame others.
-*Action:* use Gibbs' (1988) reflective cycle (description, feelings, evaluation, analysis, conclusion, action plan) so that my reflections move from what happened to what I learned and what I will do differently.
+**3. Critical analysis.** My check-ins often describe tools rather than evaluate them.
+*Action:* for every tool, note when it works, its limitations and one source, for example the HMW critiques from Week 3.
 
-# Check-in 5: Problem framing and creativity
+**4. Reflecting on group work.**
+*Action:* use Gibbs' (1988) reflective cycle to move from what happened to what I learned and what I will do differently.
+
+The rich-picture activity ("Don't say it. Don't write it. Draw it!") also showed me that drawing helps me communicate when words are hard. I will consider using one simple visual in my presentation, which the brief allows when it supports a point.
+
+# Check-in 5 (Week 5): Problem framing and creativity
 
 ## Q1. What insights from the assigned research report, "So...what's the problem?", stood out to you as significant or surprising? Explain why you found them noteworthy.
 
-> **[EDIT: I could not find this report online. Replace the two bracketed findings with real points from it; keep the explanations if they still fit.]**
+Three insights from Team 14's report stood out to me.
 
-Two insights from the report stood out to me.
+**1. The problem was reframed from "girls lose interest" to "girls are pushed out".** The report challenges the common view that teenage girls drop out of sport because "their priorities change". Almost two-thirds of girls want to be more active, and 75% of women in England want to exercise more but face barriers (Team 14, 2024). I found this significant because the frame decides what can be designed. If girls simply lose interest, there is nothing to design; if they are pushed out by coaching, kit, PE culture and stereotypes, there are many places to intervene. It is a clear example of Dorst's (2015) frame creation. I noticed the same pattern in the other two reports we studied. Limina found that the barrier to VR was time and identity, not price (Allen, 2020), and PastTimes found that adults were curious about history but put off by how it is presented. In all three cases, the obvious explanation was wrong.
 
-The first was **[EDIT: finding 1, e.g. that teams often define the problem in terms of a solution they already have in mind]**. This felt significant because it described exactly what we had been doing. Our first problem statement was close to **[EDIT: e.g. "How might we build an app that lists support services for international students?"]**, which already assumed that the answer was an app and that the problem was missing information. Wedell-Wedellsborg (2017) makes a similar argument: reframing a problem is often more valuable than generating more solutions, and the right frame can make a "hard" problem much easier.
+**2. The team pivoted twice during research.** They started with women's football boots and ACL injuries. An expert interview showed this was part of an under-funded and under-researched system in women's football, so they widened their focus, and then widened it again to girls' and women's sport in general. This surprised me, because I had seen pivots as a sign of failure; here they were evidence that the research was doing its job. The risk is that the scope became very broad, and the team managed this by building a problem map.
 
-The second was **[EDIT: finding 2, e.g. that a well-defined problem has to be grounded in evidence from users, not in the team's assumptions]**. This surprised me because, as an international student myself, I had assumed I already understood the problem. Our interview showed otherwise: Interviewee A described services I had never heard of, and placed the problem in trust, stigma and timing rather than in a lack of information.
+**3. Systems thinking and ethics shaped the solution.** Using a socio-ecological model with intrapersonal, interpersonal and organisational levels, the team built a problem map in which the thickness of each arrow showed the strength of a relationship. They chose coaches and role models as a leverage point that would have a "knock-on" effect on girls' confidence. They were also open about their positionality: female team members facilitated the focus groups, and because they could not interview girls under 18, they relied on parents and other proxy users.
 
-Reading this alongside Dorst's (2015) frame creation helped me understand *why* framing is a core innovation skill and not just an early step. Dorst argues that open, complex problems cannot be solved within their original frame. Designers have to explore the wider context, identify the underlying themes, and propose a new frame ("if we see the problem as…, then…"). For us, the shift was from "students lack information" to "the first contact with support has to feel safe and obvious". This reframing changed which ideas were worth generating, and it is the moment that most changed my understanding of what "the problem" is.
+That last point is also my main criticism. Girls themselves are largely absent from the research, so the insights are filtered through adults. Focusing on coaches is feasible, but it may leave deeper structural causes, such as PE culture and funding, untouched.
 
-## Q2. What do you need to feel creative? Now consider how comfortable you are right now when it comes to generating creative solutions to design problem statements. How might you incorporate the things that help you be creative, for yourself, into your work as part of a design team?
+## Q2. What do you need to feel creative? Is there a room you prefer to work in, a tool you prefer to use, music you like to listen to? Do you need to be sitting down or standing up? Still or moving around? Alone or in a group? Now consider how comfortable you are right now when it comes to generating creative solutions to design problem statements. How might you incorporate the things that help you be creative, for yourself, into your work as part of a design team?
 
 > **[EDIT: this answer must describe your real preferences. The structure and sources can stay.]**
 
-**What I need to feel creative.** I am most creative **[EDIT: in the morning, in a café or the library with some background noise, sketching on paper]** rather than in complete silence. This matches research suggesting that a moderate level of ambient noise can support creative thinking (Mehta, Zhu and Cheema, 2012). I also get ideas when I am moving: a walk between campus buildings often unblocks a problem I was stuck on at my desk, and Oppezzo and Schwartz (2014) found that walking increases creative idea generation. My tools are simple: pen, paper and sticky notes before any software, because a laptop makes me edit too early. **[EDIT: music, e.g. instrumental music without lyrics when working alone.]** Most importantly, I need to **think alone first and then share in a group**. When ideas are generated through fast verbal discussion in English, I often only formulate my idea after the conversation has moved on.
+**What I need to feel creative.** I am most creative **[EDIT: in the morning, in a café or the library with some background noise, with pen and paper]** rather than in complete silence, which matches research suggesting that moderate ambient noise can support creative thinking (Mehta, Zhu and Cheema, 2012). I often get ideas while walking between buildings, and Oppezzo and Schwartz (2014) found that walking increases creative idea generation. **[EDIT: music, e.g. instrumental music without lyrics.]** Most importantly, I need to **think alone first and then share in a group**. This week's lecture helped me understand why: Taylor, Berry and Block (1958) found that people brainstorming together produced fewer ideas than the same number of people working alone, and brainwriting is designed to fix this.
 
-**How comfortable I am now.** Moderately comfortable. I can generate many ideas on paper, but I am less confident proposing unusual ideas out loud, especially early in a project when I worry they are "wrong". Kelley and Kelley (2013) describe this as a lack of creative confidence rather than a lack of creativity, which is encouraging, because confidence can be built through practice. Amabile (1998) also shows that creativity depends heavily on the environment: unrealistic time pressure and fear of harsh judgement reduce it.
+**How comfortable I am now.** Moderately comfortable. In Sprint 1, the creative-thinking prompts ("What would this look like if it were a game?", "How might a child approach this?") showed me that I can produce many ideas when an exercise is structured. I am less confident sharing unusual ideas out loud, especially in device-free workshops without translation tools, where I sometimes only form my idea after the discussion has moved on. Kelley and Kelley (2013) describe this as a lack of creative confidence rather than a lack of creativity, and Dell'Era et al. (2020) list building creative confidence as one of the purposes of ideation in design thinking. The Maya Angelou quote in the lecture made the same point: inspiration comes from showing up and working, not from waiting for it.
 
-**Bringing this into the team.** I will:
+**Bringing this into Team B2.** I will:
 
-1. suggest a few minutes of silent brainwriting before every open discussion, so that everyone contributes, not only the fastest speakers (Diehl and Stroebe, 1987);
-2. propose short standing or walking idea sessions at the board, instead of everyone sitting behind laptops;
-3. share my preferences openly when we agree how we work as a team, and ask others for theirs, since the conditions for creativity differ from person to person.
+1. suggest brainwriting rounds before open discussion, so that every member contributes, not only the fastest speakers;
+2. use sketching and drawing, which the Week 4 rich-picture activity showed me helps me communicate;
+3. propose short standing or walking idea sessions instead of everyone sitting at laptops;
+4. share my preferences when we agree how we work as a team, and ask the others for theirs.
 
-This turns a personal habit into a team process and makes it easier for everyone to share unfinished ideas.
+This turns personal habits into team processes. It also responds to the "frictions" that Carlgren and BenMahmoud-Jouini (2022) describe when design thinking meets existing ways of working, because it gives different working styles a place in the process.
 
-# Check-in 6: Midpoint
+# Check-in 6 (Week 6): Midpoint
 
 ## Q1. We are at the midpoint of the unit. How has your understanding of "innovation practice" changed compared to what you thought in week 1?
 
-In week 1 I defined innovation practice as "a repeatable way of working that turns an understanding of people's problems into ideas that are implemented and create value". I still agree with this, but halfway through the unit I would change the emphasis in three ways.
+In Week 1, I defined innovation practice as "a repeatable, people-centred way of working that turns an understanding of a problem into ideas that are tested, adopted and create value for others". I still agree with this, but at the midpoint I would change the emphasis in four ways.
 
-**1. From ideas to problems.** In week 1, ideas were at the centre of my view of innovation. Now I think the most important, and most difficult, part is framing the problem. In our project the biggest step forward was not an idea at all, but the reframing from "international students lack information" to "first contact with support needs to feel safe and obvious" (Dorst, 2015).
+**1. From ideas to frames.** I used to think the core of innovation was the idea. Sprint 1 and the readings showed me that the core is how the problem is framed. In all three reports we studied, the breakthrough was a reframe: from "boring history" to "a risky use of leisure time", from "price" to "time and identity", and from "girls lose interest" to "girls are pushed out" (Dorst, 2015; Gamman and Pascoe, 2004).
 
-**2. From individual creativity to team practice.** I used to picture innovation as individual talent. Now I see synthesis, framing and evaluation as collective activities: the quality of our outputs depended on how well we listened to each other and resolved disagreements. Innovation practice includes facilitation and teamwork, not only creative thinking.
+**2. From individual creativity to shared sensemaking.** Synthesis showed me that meaning is built together, and that the quality of our insights depended on how well we listened to and challenged each other (Weick et al., 2005).
 
-**3. From a linear process to an iterative and systemic one.** I expected to move neatly through the Double Diamond. In reality we went back to Discover when we realised that our insight relied too heavily on one interview **[EDIT: what you actually did, e.g. more interviews / secondary research]**. I also began to see the problem as a system in which housing, money, part-time work, isolation and help-seeking all affect each other (Meadows, 2008). Because of this, I now value service-level, incremental improvements more. Improving how existing services are found is a process or position innovation (Tidd and Bessant, 2013). It is less glamorous than a radical new product, but it may create more value.
+**3. From the user to the system.** In Week 1, "people-centred" meant focusing on the user. Now I also look at the structures and mental models around the user, using tools such as the iceberg model and ERAF, because design thinking alone can stay at the level of individual experience (Pourdehnad, Wexler and Wilson, 2011).
 
-What has not changed is my belief that innovation must create value for real people. What has changed is that I now see this as something practised through methods, evidence and collaboration, not something that comes from inspiration.
+**4. From following rules to using judgement.** Dorst's (2004) levels of design expertise describe a *novice* who "will follow strict rules to deal with the problem" and an *advanced beginner* for whom the specific situation starts to matter. In Sprint 1 I was a novice: I followed the HMW template and the insight checklist exactly. Now I am starting to notice when a tool does not fit, for example when an HMW is too optimistic about a structural problem. Measured against the design thinking attributes identified by Micheli et al. (2019), I have developed abductive reasoning and tolerance of ambiguity, but I have not yet practised prototyping and experimentation.
+
+What has not changed is my belief that innovation must create value for real people. What has changed is that I now see innovation practice as framing, sensemaking and judgement developed through practice, not only creativity.
 
 ## Q2. Finish this sentence: To avoid falling behind in Tools and Methods, this consolidation week I will…
 
 …**[EDIT the specifics]**
 
-1. **Catch up on reading and check-ins:** finish the readings for weeks **[EDIT]** and add at least one academic or industry source to each check-in, with Harvard references, so my evaluation is supported by evidence.
-2. **Build a "tools log":** one page per tool we have used (affinity diagram, empathy map, persona, HMW questions), recording what it is for, how we used it, what worked, its limitations and a source. This will become my revision guide for the presentation.
-3. **Organise our team's evidence:** put interview notes, timestamps, clusters and insight statements into one shared folder, so that every decision can be traced back to data.
-4. **Test our problem framing:** before the next sprint, check our insight against at least one more source **[EDIT: e.g. two short interviews with other international students, or published research]**, so that we are not building on one person's view.
-5. **Agree a plan with my team:** hold one planning meeting to set goals, roles and deadlines for Sprint **[EDIT: number]**.
+1. **Catch up on the readings** I only skimmed (Liedtka, 2013; Micheli et al., 2019; Dorst, 2004), and add at least one academic source to each check-in, so that my reflections evaluate rather than only describe.
+2. **Build a "tools log":** one page per tool (affinity diagram, concept map, iceberg model, ERAF, HMW template, brainwriting), recording its purpose, how we used it, what worked, its limitations and a source.
+3. **Draft a one-page timeline of my key moments** (mini-sprint, Sprint 1 synthesis, reframing, Sprint 2 ideation) as the backbone of my five-minute presentation.
+4. **Practise speaking:** answer the Week 4 peer-assessment questions, such as "Why is the synthesis stage important?", out loud in under 90 seconds, at least twice this week.
+5. **Prepare for Sprint 2 with Team B2:** re-read the Team 14 report, agree how we will make decisions and share work, and list the insights we will ideate from.
 
-At the end of the week I will review this list and note which actions I completed.
+I will follow the unit's guide of about 15 hours of independent work and review this list on Friday.
 
-# Check-in 7: Team decision-making, going broad or deep
+# Check-in 7 (Week 7): Team decision-making, going broad or deep
 
 ## Q1. How have you dealt with group projects or team decision-making in the past? What approaches or methods did you use to get everyone to agree on a direction?
 
@@ -180,129 +200,137 @@ At the end of the week I will review this list and note which actions I complete
 
 In my previous studies **[EDIT: e.g. undergraduate degree in … in …]**, most group projects worked the same way. One person, usually the most confident member or the one with the best grades, became the leader. We split the assignment into sections, everyone wrote their part separately, and the leader combined them at the end. When we had to choose a direction, we usually voted or simply followed the leader. Open disagreement was rare. Challenging a teammate in front of others could feel impolite, so people often agreed in the meeting and complained privately afterwards.
 
-This approach was efficient: decisions were quick and we always submitted on time. But this week's content helped me see its weaknesses. In Katzenbach and Smith's (1993) terms, we were a *working group* rather than a *team*: we shared information, but accountability was individual and there was no real shared purpose. Fast agreement without debate is also a warning sign of groupthink (Janis, 1972), and Lencioni (2002) explains how fear of conflict leads to a lack of real commitment. That explains why decisions everyone had "agreed" to were sometimes not followed through. I think the deeper issue was a lack of psychological safety (Edmondson, 1999): people did not feel safe to disagree.
+This approach was efficient: decisions were quick and we always submitted on time. But looking back, it had clear weaknesses. In Katzenbach and Smith's (1993) terms, we were a *working group* rather than a *team*: we shared information, but accountability was individual and there was no real shared purpose. Fast agreement without debate is also a warning sign of groupthink (Janis, 1972), and Lencioni (2002) explains how fear of conflict leads to a lack of real commitment, which explains why some decisions everyone had "agreed" to were never followed through. The deeper issue was a lack of psychological safety (Edmondson, 1999): people did not feel safe to disagree.
 
-In our current team I am trying different approaches. Before discussing options, we each write down our own view first, which avoids the polarisation that happens when everyone hears the loudest opinion first. We agree criteria before choosing, so that the discussion is about evidence rather than personalities. I have also learned that agreement and alignment are not the same thing: a decision only holds if people have had a real chance to disagree with it.
+In Team B2, a six-person team with different backgrounds, I am trying different approaches. Before discussing options, we each write down our own view first, which stops the loudest opinion from setting the direction. We agree criteria before choosing, so the discussion is about evidence rather than personalities. I have also learned that agreement and alignment are not the same thing: a decision only holds if people have had a real chance to disagree with it.
 
 ## Q2. Consider how you evaluate ideas. Do you study one concept at a time (going deep)? Do you look at a large number of ideas first, before choosing a path or two (going broad)? When might it be appropriate or advantageous to go broad, and when is it better to go deep?
 
-My natural tendency is to **go deep too early** **[EDIT: if this is not true of you, reverse it]**. Once I find an idea I like, I start improving it straight away, working out details and justifying it, instead of looking for alternatives. In our project this happened when the team became attached to Interviewee A's suggestion of an international student support hub. It was a good idea, but we started developing it before exploring other ways of solving the same problem.
+My natural tendency is to **go deep too early** **[EDIT: reverse this if it is not true of you]**. Once I like an idea, I start developing and defending it instead of looking for alternatives. Razzouk and Shute (2012) describe this as a typical novice pattern: less experienced designers tend to work depth-first and become fixated on early concepts, while experts tend to work breadth-first. Liedtka (2013) gives a cognitive explanation: the "focusing illusion" limits the range of ideas we consider, and the "endowment effect" makes us overvalue ideas we already own.
 
-Design theory recommends a rhythm between the two. Guilford (1967) distinguished divergent thinking (generating many possibilities) from convergent thinking (narrowing down to the best one), and the Double Diamond builds this rhythm into each stage (Design Council, 2019). Going deep too early risks *design fixation*, where designers get stuck on their first idea or on familiar examples (Jansson and Smith, 1991).
+Good design practice builds in a rhythm between the two. Guilford (1967) distinguished divergent from convergent thinking, and our unit's process alternates between them at every stage. Team 14 show how this works: they went broad with brainwriting, scored the ideas individually against weighted criteria, narrowed down to three concepts (conversation cards, a co-creation workshop and a coaching scheme), and only then went deep through prototyping and testing (Team 14, 2024).
 
-**When to go broad:** at the start of each diamond, when uncertainty is high and the problem is ill-defined or "wicked" (Rittel and Webber, 1973); when the team keeps returning to the same idea; and whenever ideas are cheap to generate. Osborn's (1953) principle that quantity breeds quality applies most here.
+**When to go broad:** at the start of a stage, when the problem is open and complex (Dorst, 2015); when the team keeps coming back to the same idea; and whenever ideas are cheap to generate. Osborn's (1953) rule "go for quantity" is most useful here.
 
-**When to go deep:** once there is evidence that a direction meets a real need; when we need to test feasibility or viability; when constraints such as time, budget or university rules are clear; and close to a deadline, when refining one strong concept is worth more than ten rough ones.
+**When to go deep:** when there is evidence that a direction meets a real need; when we need to test feasibility or viability; when constraints are clear; and near a deadline, when refining one strong concept is worth more than ten rough ones.
 
-In practice, I now aim for "broad, then deep, then broad again". In our project we went back and generated **[EDIT: number]** alternative concepts, such as **[EDIT: a peer-buddy scheme, a pre-arrival checklist, a multilingual "first contact" chat service, scam-awareness sessions]**, before choosing one to develop in depth. Within the chosen concept, we then went broad again on how it could work.
+In Sprint 2 I am trying to work "broad, then deep, then broad again". **[EDIT: e.g. In Team B2 we generated around … ideas through brainwriting and SCAMPER, chose three with dot voting and a desirability–feasibility–viability check, and then went broad again on how our chosen concept could work.]**
 
-# Check-in 8: Feedback and idea evaluation
+# Check-in 8 (Week 8): Feedback and idea evaluation
 
 ## Q1. How have you experienced the feedback individually and in your teams? Are you able to respond positively, or are you resisting rework?
 
 > **[EDIT: describe the real feedback you received.]**
 
-Honestly, our first reaction to feedback was mixed. When our tutors told us that **[EDIT: e.g. our problem statement was still too broad and partly solution-led, and our persona relied on assumptions]**, the team's first response was defensive. We had spent many hours on that work, and some of us argued for keeping it. I noticed the same reaction in myself. Looking back, this is the "IKEA effect": people overvalue things they have made themselves (Norton, Mochon and Ariely, 2012), which makes rework feel like a loss rather than progress.
+I have received feedback in three ways during this unit: from classmates (the pair review of insights in Week 3 and the peer assessment in Week 4), from the teaching team (the 1-to-1 discussions in Week 4 and comments on our sprint work), and from within Team B2.
 
-What helped us move from resistance to a positive response was treating feedback like user research: data to make sense of, not a judgement of us. We asked follow-up questions to understand the reasoning, then sorted the comments into "agree and act", "need to test" and "disagree, with reasons". This kept the discussion about the work rather than the people who made it, which is the "respectful candour" Edmondson (2018) describes as the basis of psychological safety. **[EDIT: what you changed, e.g. we narrowed the problem to the first six weeks after arrival, and rewrote the persona around situations rather than nationality.]** The reworked version was clearly stronger.
+Honestly, my first reaction was not always positive. When we were told that **[EDIT: e.g. our Sprint 1 insight was still a description rather than an insight, or our Sprint 2 ideas were too close to existing solutions]**, the team's first response was defensive, because we had spent many hours on that work. I noticed the same reaction in myself. Liedtka (2013) calls this the "endowment effect": we overvalue what we already own, including our own ideas. The "IKEA effect" describes the same thing for things we have made ourselves (Norton, Mochon and Ariely, 2012).
 
-Individually, I find written feedback easier to accept than feedback given in front of the group, where I sometimes stay quiet even when I have a question. I am now trying to ask at least one clarifying question every time.
+What helped us respond more positively was treating feedback like research data, something to make sense of rather than a judgement. We asked follow-up questions to understand the reasoning, then sorted the comments into "agree and act", "need to test" and "disagree, with reasons". This kept the discussion about the work rather than the people, which is the kind of "respectful candour" that Edmondson (2018) describes as the basis of psychological safety. **[EDIT: what you changed, and how it improved the work.]**
 
-The bigger lesson is about timing. Rework hurts most when we have invested the most. Lean thinking suggests getting feedback early on low-fidelity versions so that learning is cheap (Ries, 2011). I now want to share rough work earlier, using simple formats such as "I like, I wish, what if", so that feedback becomes routine rather than a verdict.
+Individually, I accept written feedback more easily than feedback in front of the group, where I sometimes stay quiet even when I have a question. I am now trying to ask at least one clarifying question each time.
+
+The bigger lesson is about timing: rework hurts most when we have invested the most. Lean thinking suggests getting feedback early on low-fidelity versions, so that learning is cheap (Ries, 2011). In Sprint 3 I want to share rough work earlier, so that feedback becomes a routine rather than a verdict.
 
 ## Q2. Why do we do idea evaluation as a team, and how have you found the idea evaluation tools?
 
-**Why as a team.** Evaluating ideas alone makes us vulnerable to our own biases. Liedtka (2015) argues that much of design thinking's value comes from reducing cognitive biases, such as projecting our own preferences onto users or looking only for evidence that confirms an idea we already like. A team with different backgrounds covers more of the problem and catches blind spots: for example, a teammate **[EDIT: e.g. with work experience in …]** pointed out **[EDIT: an issue we had missed, e.g. data-protection rules on sharing student information between services]**. Team evaluation also builds commitment, because people work harder on an idea they helped choose (Lencioni, 2002). Finally, it makes the decision transparent, so we can explain to tutors and stakeholders why we chose one idea over another.
+**Why as a team.** Evaluating ideas alone makes us vulnerable to our own biases. Liedtka (2013) lists several that affect idea selection, including "hypothesis confirmation bias" (looking only for evidence that supports an idea we like), the endowment effect, and the "planning fallacy" (underestimating cost and time). A team with different backgrounds catches more of these blind spots: for example, a teammate **[EDIT]** pointed out **[EDIT: an issue we had missed]**. Team evaluation also builds commitment, because people work harder on an idea they helped to choose (Lencioni, 2002), and it makes the decision transparent and easier to explain to tutors and stakeholders.
 
-However, team evaluation has its own risks: groupthink, the most confident voice dominating, and choosing ideas because they are popular or easy rather than valuable.
+But team evaluation has its own risks: groupthink (Janis, 1972), the most confident voice dominating, and choosing ideas because they are popular or easy rather than valuable.
 
 **How I found the tools. [EDIT: keep the tools you used]**
 
-- **Dot voting** was quick and democratic and gave quieter members a voice. But it measures popularity, not quality, and people are influenced by where others have already placed their dots. We improved it by voting silently and at the same time.
-- **Desirability–feasibility–viability scoring** (Brown, 2009) was the most useful, because it forced us to agree criteria before choosing. Its weakness was false precision: without data, our feasibility and viability scores were guesses presented as numbers.
-- **The impact/effort matrix** (Gray, Brown and Macanufo, 2010) helped us spot quick wins, but it can push a team towards safe, incremental ideas.
+- **Desirability–feasibility–viability** (Brown, 2009), which we have used since the Week 1 mini-sprint, is simple and memorable. But without evidence, "feasible" and "viable" are often guesses.
+- **Dot voting** (Week 3 seminar) was quick and gave everyone a voice. It measures popularity rather than quality, and people are influenced by where others have placed their dots, so we started voting silently and at the same time.
+- **A weighted decision matrix**, the approach Team 14 used after brainwriting, forced us to agree criteria and weights before scoring, and scoring individually first reduced anchoring. Its weakness is false precision: the numbers look objective, but they are still judgements.
 
 My conclusion is that evaluation tools do not give us the answer; they structure the conversation. Their output should be a shortlist to test with users, not a final decision.
 
-# Check-in 9: Service design and customer journey mapping
+# Check-in 9 (Week 9): Service design and journey mapping
 
 ## Q1. Watch Marc Stickdorn, "Doing is the Hard Part: How to Embed Service Design in Organizations". Reflect on what you have been learning about the Design Thinking Process. What are the topics and design process characteristics that you recognise?
 
 > **[EDIT: check each point against the video as you watched it.]**
 
-Stickdorn's talk (Stickdorn, 2019) connected strongly with what I have learned about design thinking. I recognised five topics.
+Stickdorn's talk (Stickdorn, 2019) connected strongly with what I have learned in this unit. I recognised five topics and characteristics.
 
-**1. An iterative, non-linear process.** He describes service design as research, ideation, prototyping and implementation, but stresses that real projects loop back many times. This matches the evolved Double Diamond and Newman's (2010) squiggle from week 1, and our own experience of going back to research after our first problem framing.
+**1. An iterative process.** He describes service design as research, ideation, prototyping and implementation, looping back many times. This maps closely onto our unit's process (Explore, Synthesise, Ideate & Prototype, Deliver) and onto my own experience: in Sprint 1 we kept returning to the data as our insights changed.
 
-**2. Ideation is overrated; prototyping is underrated.** This was the point I recognised most. Our team spent a lot of energy generating and debating ideas, but we learned much more once we made something tangible and tested it **[EDIT: e.g. a paper mock-up or role-play of the first-contact conversation]**.
+**2. "Ideation is overrated; prototyping is underrated."** This was the point I recognised most. In the mini-sprint and Sprint 2 we generated many ideas quickly, but we learned the most when we made something tangible, even a one-page paper advert.
 
-**3. Research-based, not assumption-based, work.** Stickdorn et al. (2018) distinguish assumption-based journey maps, which are useful as a starting point, from research-based maps, which should guide decisions. This links back to my synthesis reflection: assumptions are hypotheses to test.
+**3. Research-based rather than assumption-based work.** Stickdorn et al. (2018) distinguish assumption-based journey maps, which are a useful starting point, from research-based maps, which should guide decisions. This echoes Kolko's (2010) point that synthesis must be traceable to data.
 
-**4. Collaboration and co-creation.** Service design cannot be done by designers alone; staff and users have to be involved. In our context, a better first-contact service would depend on people across the university, such as student services, the Students' Union and personal tutors.
+**4. Co-creation: "we are all designers".** Our unit introduction quoted Stickdorn's idea that everyone designs, but only some of us are aware of it. Service design is collaborative and has to involve staff and users; Team 14's co-creation workshop concept is one example.
 
-**5. "Doing is the hard part": implementation and embedding.** This was the most challenging point for me. Our sprints end with a prototype, but Stickdorn argues that the weakest stage is usually implementation, because organisations' structures, processes and cultures do not change. This links to ambidexterity: organisations must balance exploiting existing services with exploring new ones (O'Reilly and Tushman, 2004). It also supports critics who argue that design thinking can stay at workshop level without changing the systems behind a problem (Iskander, 2018).
+**5. "Doing is the hard part": implementation.** This was the most challenging point for me. Most of our sprint work stops at insights, ideas or prototypes, but Stickdorn argues that the real difficulty is embedding change in an organisation's structures, processes and culture. The PastTimes data showed this: Tim Cole's *Reflecting the Past* worked, but within the National Trust it mainly reached existing visitors. Critics make a similar point, arguing that design thinking can stay at workshop level without changing the systems behind a problem (Iskander, 2018).
 
-Overall, I recognise the six principles of *This Is Service Design Doing*: human-centred, collaborative, iterative, sequential, real and holistic (Stickdorn et al., 2018). The one our project has shown least so far is "real": testing in the actual context with real students and staff.
+Overall, I recognise the six principles of *This Is Service Design Doing*: human-centred, collaborative, iterative, sequential, real and holistic (Stickdorn et al., 2018). The one our work has shown least so far is "real": testing in the actual context, with real users.
 
-## Q2. The speaker talks about Customer Journey Mapping. You were asked to prepare such maps in week 8. Discuss briefly how you used this tool in your team. Talk about the role of this tool in your prototyping.
+## Q2. The speaker in the video above talks about Customer Journey Mapping. You were asked to prepare such maps on week 8. Discuss briefly how you used this tool in your team. Talk about the role of this tool in your prototyping.
 
-> **[EDIT: adjust to your real map.]**
+> **[EDIT: I have assumed Sprint 3 continued the women-and-girls-in-sport topic. Replace the persona, stages and prototype with your team's real map.]**
 
-**How we used it.** We mapped the journey of our persona **[EDIT: name]** from accepting an offer to the end of the first term. The stages were: pre-arrival (finding accommodation), arrival, the first weeks (registering with a GP, opening a bank account), the first real difficulty (money pressure, homesickness or a low mood), and seeking help. For each stage we mapped actions, touchpoints, thoughts and feelings, pain points and opportunities, and drew an emotional curve (Kalbach, 2020). We filled the map mainly with evidence from our affinity diagram, such as rental scams before arrival, the unfamiliar GP system, and isolation caused by work and study pressure.
+**How we used it.** In Week 8 our team mapped the journey of our persona **[EDIT: e.g. a 14-year-old girl in Bristol who plays for a local football club and is thinking of quitting]**. The stages were: first experiences of sport (primary-school PE), joining a club, training and matches, the move to secondary school and puberty, a negative moment (a dismissive comment from a coach, or a friend leaving the team), and the decision to stay or drop out. For each stage we mapped actions, touchpoints (PE lessons, the coach, teammates, parents, kit, role models on social media), thoughts and feelings, pain points and opportunities, and drew an emotional curve (Kalbach, 2020).
 
-The map showed two things that our separate themes had not. First, the lowest emotional point is not the problem itself but the moment *after* it, when the student does not know where to go. Second, there are many touchpoints (personal tutor, Students' Union, Money Advice, counselling, Nightline), but they are disconnected, and the student has to work out the connections alone.
+The map showed us things that our separate insights had not. The emotional low point was not a single event but a build-up of small moments: uncomfortable kit, a coach who seemed "uninterested", and then a friend quitting. That last moment matters because 63% of young women say they would not play sport without a friend (Team 14, 2024). The map also showed that the coach appears at almost every stage, which supported choosing coaches as a leverage point. Just as importantly, it aligned our team: it gave six people one shared picture instead of six separate views (Gibbons, 2018).
 
 **Its role in our prototyping:**
 
-1. **It showed us *where* to prototype.** We focused on the "moment of truth" when a student first reaches out for help, rather than prototyping the whole service.
-2. **It showed us *what* to prototype.** Instead of a single object, we prototyped the experience across touchpoints **[EDIT: e.g. a role-play/desktop walkthrough of a student contacting the hub, plus a simple landing page]**. This follows Stickdorn et al.'s (2018) approach to prototyping service experiences, and Houde and Hill's (1997) point that a prototype should be designed around the question you want it to answer.
-3. **It became our test script, and we updated it after testing.** We walked testers through the journey stage by stage and noted where the prototype changed how they felt. **[EDIT: what you learned and changed.]**
+1. **It showed us *where* to prototype:** at the moment of highest risk, **[EDIT: e.g. the first weeks after moving to secondary school]**, rather than across the whole journey.
+2. **It showed us *what* to prototype:** a service experience across several touchpoints rather than a single object **[EDIT: e.g. a set of conversation cards for coaches, tested in a role-play]**. A prototype should be designed around the question you want it to answer (Houde and Hill, 1997).
+3. **It became our test script:** we walked testers through the journey stage by stage and noted where the prototype changed how they felt. **[EDIT: what you learned and changed.]**
 
-**Limitations.** Our map was partly assumption-based, built from one in-depth interview and our own experiences, so it risks presenting a single "average" student. Rosenbaum, Otalora and Ramírez (2017) also warn that journey maps are often built from internal assumptions and show an idealised path. Next time I would build separate maps for different student situations and validate them with more students before prototyping.
+**Limitations.** Our map was partly assumption-based, built from the report and from proxy users rather than girls themselves, so it risks presenting one "average" girl. Rosenbaum, Otalora and Ramírez (2017) also warn that journey maps are often built from internal assumptions and show an idealised path. Next time, I would co-create the map with real users before prototyping.
 
 # References
 
-Amabile, T.M. (1998) 'How to kill creativity', *Harvard Business Review*, 76(5), pp. 76–87.
+Allen, C. (2020) *Beyond the Early Adopter: Widening the Appeal for Virtual Reality*. Bristol: Limina Immersive and Creative Industries Policy and Evidence Centre.
 
-Braun, V. and Clarke, V. (2006) 'Using thematic analysis in psychology', *Qualitative Research in Psychology*, 3(2), pp. 77–101.
+American Society for Quality (2023) *Affinity diagram*. Available at: https://asq.org/quality-resources/affinity (Accessed: [EDIT: date]).
+
+Bacigalupo, M., Kampylis, P., Punie, Y. and Van den Brande, G. (2016) *EntreComp: The Entrepreneurship Competence Framework*. Luxembourg: Publication Office of the European Union.
 
 Brown, T. (2009) *Change by Design: How Design Thinking Transforms Organizations and Inspires Innovation*. New York: HarperBusiness.
 
-Christensen, C.M., Hall, T., Dillon, K. and Duncan, D.S. (2016) 'Know your customers' "jobs to be done"', *Harvard Business Review*, 94(9), pp. 54–62.
+BSI (2019) *BS ISO 56002:2019 Innovation management – Innovation management system – Guidance*. London: British Standards Institution.
+
+Buchanan, R. (1992) 'Wicked problems in design thinking', *Design Issues*, 8(2), pp. 5–21.
+
+Carlgren, L. and BenMahmoud-Jouini, S. (2022) 'When cultures collide: what can we learn from frictions in the implementation of design thinking?', *Journal of Product Innovation Management*, 39(1), pp. 44–65.
 
 Cooper, A. (1999) *The Inmates Are Running the Asylum*. Indianapolis, IN: Sams.
 
-Design Council (2019) *Framework for Innovation: Design Council's evolved Double Diamond*. Available at: https://www.designcouncil.org.uk/our-resources/framework-for-innovation/ (Accessed: [EDIT: date]).
+Dell'Era, C., Magistretti, S., Cautela, C., Verganti, R. and Zurlo, F. (2020) 'Four kinds of design thinking: from ideating to making, engaging, and criticizing', *Creativity and Innovation Management*, 29(2), pp. 324–344.
 
-Diehl, M. and Stroebe, W. (1987) 'Productivity loss in brainstorming groups: toward the solution of a riddle', *Journal of Personality and Social Psychology*, 53(3), pp. 497–509.
+Donella Meadows Project (2024) *Systems thinking resources: the iceberg model*. Available at: https://donellameadows.org/systems-thinking-resources/ (Accessed: [EDIT: date]).
+
+Dorst, C.H. (2004) 'Investigating the nature of design thinking', in *Futureground: Design Research Society International Conference 2004*, Monash University, 17–21 November. Vol. 2, pp. 72–80.
 
 Dorst, K. (2015) *Frame Innovation: Create New Thinking by Design*. Cambridge, MA: MIT Press.
+
+Dykes, B. (2016) 'Actionable insights: the missing link between data and business value', *Forbes*. Available at: [EDIT: link from the Week 2 lecture] (Accessed: [EDIT: date]).
 
 Edmondson, A. (1999) 'Psychological safety and learning behavior in work teams', *Administrative Science Quarterly*, 44(2), pp. 350–383.
 
 Edmondson, A.C. (2018) *The Fearless Organization: Creating Psychological Safety in the Workplace for Learning, Innovation, and Growth*. Hoboken, NJ: Wiley.
 
-Forbes-Mewett, H. and Sawyer, A.-M. (2016) 'International students and mental health', *Journal of International Students*, 6(3), pp. 661–677.
+Gamman, L. and Pascoe, T. (2004) 'Design out crime? Using practice-based models of the design process', *Crime Prevention and Community Safety*, 6(4), pp. 37–56.
+
+Gibbons, S. (2018) *Journey mapping 101*. Nielsen Norman Group. Available at: https://www.nngroup.com/articles/journey-mapping-101/ (Accessed: [EDIT: date]).
 
 Gibbs, G. (1988) *Learning by Doing: A Guide to Teaching and Learning Methods*. Oxford: Further Education Unit, Oxford Polytechnic.
 
-Gray, D., Brown, S. and Macanufo, J. (2010) *Gamestorming: A Playbook for Innovators, Rulebreakers, and Changemakers*. Sebastopol, CA: O'Reilly.
+Godin, B. (2015) *Innovation: A Conceptual History of an Anonymous Concept*. Project on the Intellectual History of Innovation, Working Paper No. 21. Available at: http://www.csiic.ca/PDF/WorkingPaper21.pdf (Accessed: [EDIT: date]).
 
 Guilford, J.P. (1967) *The Nature of Human Intelligence*. New York: McGraw-Hill.
 
-Harley, A. (2015) *Personas make users memorable for product team members*. Nielsen Norman Group. Available at: https://www.nngroup.com/articles/persona/ (Accessed: [EDIT: date]).
-
-Hasso Plattner Institute of Design at Stanford (2010) *An Introduction to Design Thinking: Process Guide*. Stanford, CA: d.school.
-
 Houde, S. and Hill, C. (1997) 'What do prototypes prototype?', in Helander, M., Landauer, T.K. and Prabhu, P. (eds) *Handbook of Human-Computer Interaction*. 2nd edn. Amsterdam: Elsevier, pp. 367–381.
 
-IDEO.org (2015) *The Field Guide to Human-Centered Design*. San Francisco, CA: IDEO.org.
+Innovate UK (2020) *Design in Innovation Strategy 2020–2024*. Available at: https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/910246/InnovateUK_DesignStrategy_Web-Enabled.pdf (Accessed: [EDIT: date]).
 
 Iskander, N. (2018) 'Design thinking is fundamentally conservative and preserves the status quo', *Harvard Business Review*, 5 September. Available at: https://hbr.org/2018/09/design-thinking-is-fundamentally-conservative-and-preserves-the-status-quo (Accessed: [EDIT: date]).
 
 Janis, I.L. (1972) *Victims of Groupthink*. Boston, MA: Houghton Mifflin.
-
-Jansson, D.G. and Smith, S.M. (1991) 'Design fixation', *Design Studies*, 12(1), pp. 3–11.
 
 Kalbach, J. (2020) *Mapping Experiences: A Complete Guide to Customer Alignment through Journeys, Blueprints, and Diagrams*. 2nd edn. Sebastopol, CA: O'Reilly.
 
@@ -312,48 +340,48 @@ Kelley, T. and Kelley, D. (2013) *Creative Confidence: Unleashing the Creative P
 
 Kimbell, L. (2011) 'Rethinking design thinking: Part I', *Design and Culture*, 3(3), pp. 285–306.
 
+Kimbell, L. (2014) *The Service Innovation Handbook*. Amsterdam: BIS Publishers.
+
 Kolko, J. (2010) 'Abductive thinking and sensemaking: the drivers of design synthesis', *Design Issues*, 26(1), pp. 15–28.
+
+Kumar, V. (2012) *101 Design Methods: A Structured Approach for Driving Innovation in Your Organization*. Hoboken, NJ: Wiley.
 
 Lencioni, P. (2002) *The Five Dysfunctions of a Team*. San Francisco, CA: Jossey-Bass.
 
-Liedtka, J. (2015) 'Perspective: linking design thinking with innovation outcomes through cognitive bias reduction', *Journal of Product Innovation Management*, 32(6), pp. 925–938.
+Liedtka, J. (2013) *Design Thinking: What It Is and Why It Works*. Design at Darden Working Paper Series. Charlottesville, VA: Darden School of Business, University of Virginia.
 
 Marsden, N. and Haag, M. (2016) 'Stereotypes and politics: reflections on personas', in *Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems*. New York: ACM, pp. 4017–4031.
 
-Meadows, D.H. (2008) *Thinking in Systems: A Primer*. White River Junction, VT: Chelsea Green.
-
 Mehta, R., Zhu, R. and Cheema, A. (2012) 'Is noise always bad? Exploring the effects of ambient noise on creative cognition', *Journal of Consumer Research*, 39(4), pp. 784–799.
 
-Newman, D. (2010) *The Process of Design Squiggle*. Available at: https://thedesignsquiggle.com/ (Accessed: [EDIT: date]).
+Micheli, P., Wilner, S.J.S., Bhatti, S.H., Mura, M. and Beverland, M.B. (2019) 'Doing design thinking: conceptual review, synthesis, and research agenda', *Journal of Product Innovation Management*, 36(2), pp. 124–148.
 
 Norton, M.I., Mochon, D. and Ariely, D. (2012) 'The IKEA effect: when labor leads to love', *Journal of Consumer Psychology*, 22(3), pp. 453–460.
-
-O'Reilly, C.A. and Tushman, M.L. (2004) 'The ambidextrous organization', *Harvard Business Review*, 82(4), pp. 74–81.
 
 Oppezzo, M. and Schwartz, D.L. (2014) 'Give your ideas some legs: the positive effect of walking on creative thinking', *Journal of Experimental Psychology: Learning, Memory, and Cognition*, 40(4), pp. 1142–1152.
 
 Osborn, A.F. (1953) *Applied Imagination*. New York: Scribner.
 
-Pernice, K. (2018) *Affinity diagramming for collaboratively sorting UX findings and design ideas*. Nielsen Norman Group. Available at: https://www.nngroup.com/articles/affinity-diagram/ (Accessed: [EDIT: date]).
+Pourdehnad, J., Wexler, E.R. and Wilson, D.V. (2011) 'Integrating systems thinking and design thinking', *The Systems Thinker*, 22(9).
 
-Pruitt, J. and Adlin, T. (2006) *The Persona Lifecycle: Keeping People in Mind Throughout Product Design*. San Francisco, CA: Morgan Kaufmann.
+Razzouk, R. and Shute, V. (2012) 'What is design thinking and why is it important?', *Review of Educational Research*, 82(3), pp. 330–348.
 
 Ries, E. (2011) *The Lean Startup*. New York: Crown Business.
 
-Rittel, H.W.J. and Webber, M.M. (1973) 'Dilemmas in a general theory of planning', *Policy Sciences*, 4(2), pp. 155–169.
-
 Rosenbaum, M.S., Otalora, M.L. and Ramírez, G.C. (2017) 'How to create a realistic customer journey map', *Business Horizons*, 60(1), pp. 143–150.
 
-Sawir, E., Marginson, S., Deumert, A., Nyland, C. and Ramia, G. (2008) 'Loneliness and international students: an Australian study', *Journal of Studies in International Education*, 12(2), pp. 148–180.
+Simon, H.A. (1969) *The Sciences of the Artificial*. Cambridge, MA: MIT Press.
 
-[EDIT: Author] ([EDIT: year]) *So...what's the problem?* [EDIT: publisher / Blackboard link].
+Smith, T. (2021) *Concept mapping*. Research Starters: Social Sciences & Humanities. EBSCO Information Services. Available at: https://www.ebsco.com/research-starters/social-sciences-and-humanities/concept-mapping (Accessed: [EDIT: date]).
 
 Stickdorn, M. (2019) *Doing is the hard part: how to embed service design in organizations* [conference talk]. From Business to Buttons 2019. Available at: [EDIT: video link from Blackboard] (Accessed: [EDIT: date]).
 
 Stickdorn, M., Hormess, M.E., Lawrence, A. and Schneider, J. (2018) *This Is Service Design Doing: Applying Service Design Thinking in the Real World*. Sebastopol, CA: O'Reilly.
 
-Tidd, J. and Bessant, J. (2013) *Managing Innovation: Integrating Technological, Market and Organizational Change*. 5th edn. Chichester: Wiley.
+Taylor, D.W., Berry, P.C. and Block, C.H. (1958) 'Does group participation when using brainstorming facilitate or inhibit creative thinking?', *Administrative Science Quarterly*, 3(1), pp. 23–47.
 
-Tuckman, B.W. (1965) 'Developmental sequence in small groups', *Psychological Bulletin*, 63(6), pp. 384–399.
+Team 14 (2024) *So...What's the Problem? The Unjust System Pushing Women and Girls out of Sport*. Demonstrator project report. Centre for Innovation and Entrepreneurship, University of Bristol [provided on Blackboard].
 
-Wedell-Wedellsborg, T. (2017) 'Are you solving the right problems?', *Harvard Business Review*, 95(1), pp. 76–83.
+[EDIT: authors] (2024) *[EDIT: title of the PastTimes report]*. Sprint 1 research data. Centre for Innovation and Entrepreneurship, University of Bristol [provided on Blackboard].
+
+Weick, K.E., Sutcliffe, K.M. and Obstfeld, D. (2005) 'Organizing and the process of sensemaking', *Organization Science*, 16(4), pp. 409–421.
